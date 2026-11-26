@@ -14,7 +14,7 @@
 >
 > - 本报告全部数字为**自测**：本机重新执行得到，没有论文或第三方转引值。
 > - 分母是 **test 分片 8,346 行 / 87 视频**（`md5 3e00318bbef75a254e7a2ee803fb0be5`，0.3 与 0.4 逐字节相同），
->   **不是全部 114,302 个样本**（train 58,825 / val 16,367 / test 8,346），不要把分片数字读成全量。
+>   **不是全部样本**（0.4 共 114,302 条；test 只占 8,346 条，其余在 train/val），不要把分片数字读成全量。
 > - 文中同框出现的三个命中数属于不同版本与口径，不可互相比较：
 >   **93.33%** = v0.4 整行命中（归档标签，`7789/8346`，见 §14）；
 >   **92.87%** = v0.3 同口径（见 §11、§14）；
@@ -87,16 +87,9 @@ backbone : 4 段卷积（通道 96/192/320/448，blocks 2/2/2/2），stride 累�
 | val CER % | 4.36 | 1.86 | 1.20 | 1.13 | 1.07 | 1.01 | 0.86 | 0.87 | 0.77 | 0.70 | 0.64 | 0.63 | **0.59** | 0.60 |
 | 行级命中 % | 74.73 | 88.56 | 92.09 | 92.55 | 93.35 | 93.22 | 94.08 | 94.48 | 94.55 | 95.01 | 95.41 | 95.81 | **95.94** | 95.81 |
 
-复现命令（固定种子 `--seed 0`）：
-
-```bash
-python distill/build_dataset.py --frames data/frames --labels distill/data/labels_lines \
-    --out distill/data_v8 --pad-x 10 --pad-y 6 --synth-keep distill/data/synth/synth_keep.jsonl
-.venv/Scripts/python.exe -u distill/train.py --amp --device cuda --workers 0 --threads 4 \
-    --batch 64 --epochs 16 --patience 6 --seed 0 \
-    --widths 96,192,320,448 --blocks 2,2,2,2 --hidden 384 --lstm-layers 2 \
-    --data distill/data_v8 --out distill/model_v8 --merge-val --scale-aug
-```
+做法（固定种子 `--seed 0`，脚本在内部仓库，不公开）：数据集由 `build_dataset.py` 生成，裁图 `--pad-x 10 --pad-y 6`，
+保留人工合成样本清单 `synth_keep.jsonl`；训练 16 轮、bs 64、宽度 96/192/320/448、blocks 2,2,2,2、hidden 384、2 层 LSTM，
+`--merge-val --scale-aug`，`--workers 0 --threads 4`。上表的曲线就是这个配方逐轮跑出来的。
 
 ---
 
@@ -507,28 +500,13 @@ pad(6,3) 裁剪上生成的，而 `build_dataset.py` 又把框扩到 pad(10,6) �
 | `quant_static.json` | 动态 vs 静态量化抽样对照 |
 | `calib.json` | 置信度分桶 + 温度 + 阈值曲线 |
 
-**复现命令**
+**做法**（脚本、数据与训练配方在内部仓库，不公开）：
 
-```bash
-# 1) 重标训练/验证集（GPU 老师，自愈重试；缺口未清零会打印 ⚠）
-python distill/tools/relabel_crops.py --data distill/data_v8 --split train --servers 2 \
-    --first-port 8097 --out distill/data_v8/_relabel_train.jsonl --resume
-python distill/tools/relabel_crops.py --data distill/data_v8 --split val --servers 2 \
-    --first-port 8097 --out distill/data_v8/_relabel_val.jsonl --resume
-# 2) 重建 data_v9（test 标签不变，与 data_v8 的 test.jsonl 逐字节相同）
-python distill/build_dataset.py --frames data/frames --labels distill/data/labels_lines \
-    --out distill/data_v9 --pad-x 10 --pad-y 6 --synth-keep distill/data/synth/synth_keep.jsonl \
-    --relabel distill/data_v8/_relabel_all.jsonl
-# 3) 训练（fp16 在本机会 nan，必须 bf16）
-.venv/Scripts/python.exe -u distill/train.py --amp --amp-dtype bf16 --device cuda --workers 0 \
-    --threads 4 --batch 64 --epochs 16 --patience 6 --widths 96,192,320,448 --blocks 2,2,2,2 \
-    --hidden 384 --lstm-layers 2 --data distill/data_v9 --out distill/model_v9 --merge-val --scale-aug
-# 4) 导出 + 全套评测（汇总 JSON 由 eval_all 生成）
-python distill/export_onnx.py --model-dir distill/model_v9_export \
-    --ckpt distill/model_v9/crnn.pt --data distill/data_v9 --bench-runs 5 --threads 4
-.venv/Scripts/python.exe distill/tools/eval_all.py --data distill/data_v9 \
-    --model-dir distill/model_v9_export --out distill/model/eval_all.json
-```
+1. **重标训练/验证集**：用 GPU 老师对**模型实际看到的裁剪图**重标，2 个标注服务并行、断点续跑；缺口未清零会打印 ⚠。
+2. **重建 `data_v9`**：裁图 `--pad-x 10 --pad-y 6`，保留合成样本清单；test 标签沿用 `data_v8`（逐字节相同，见上文 md5）。
+3. **训练**：fp16 在本机会 nan，必须 bf16；16 轮、bs 64、宽度 96/192/320/448、blocks 2,2,2,2、hidden 384、2 层 LSTM，
+   `--merge-val --scale-aug`，`--workers 0 --threads 4`。
+4. **导出 + 评测**：导出 ONNX 后跑全套评测（整帧端到端、RapidOCR 同集、量化对照），汇总 JSON 由评测脚本生成。
 
 ### 13.1 残余误差成因（8346 行逐条裁决）
 
