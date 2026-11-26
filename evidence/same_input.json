@@ -1,0 +1,257 @@
+{
+  "split": "test",
+  "onnx": "model.onnx",
+  "n": 8346,
+  "sec": 153.9,
+  "a_model_vs_label": 93.45,
+  "a_model_vs_label_canon": 93.49,
+  "a_cer": 0.0087,
+  "b_model_vs_teacher2_raw": 91.84,
+  "b_cer": 0.0121,
+  "c_model_vs_teacher2_canon": 97.53,
+  "c_cer": 0.0037,
+  "teacher2_vs_label_raw": 89.07,
+  "teacher2_vs_label_canon": 94.57,
+  "examples": [
+    {
+      "crop": "BV19wJC6bEG4__f_000006__L0.jpg",
+      "ref": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "teacher2": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "pred": "好像是那么一个悲观的气氛笼置着整个市场"
+    },
+    {
+      "crop": "BV19wJC6bEG4__f_000008__L0.jpg",
+      "ref": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "teacher2": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "pred": "好像是那么一个悲观的气氛笼置着整个市场"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000018__L0.jpg",
+      "ref": "稳定不是去散散户股",
+      "teacher2": "稳定不是去救散户股",
+      "pred": "稳定不是去救散户股"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000057__L0.jpg",
+      "ref": "撒市不是等等于奉献",
+      "teacher2": "救市不是等于奉献",
+      "pred": "救市不是等于奉献"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000062__L0.jpg",
+      "ref": "还能作为操作建设",
+      "teacher2": "不能作为操作建议",
+      "pred": "不能作为操作建议"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000066__L1.jpg",
+      "ref": "益率差不多",
+      "teacher2": "益率差不多",
+      "pred": "收益率差不多"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000071__L0.jpg",
+      "ref": "绝绝大多数人都对那一点点不",
+      "teacher2": "绝大多数人都对那一点不",
+      "pred": "绝大多数人都对那一点不"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000087__L0.jpg",
+      "ref": "他他他只要求双位数数",
+      "teacher2": "他只要求双位数",
+      "pred": "他只要求双位数"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000090__L0.jpg",
+      "ref": "门能他的KPI是5%-6%就",
+      "teacher2": "可能他的KPI是5%-6%就",
+      "pred": "可能他的KPI是5%-6%就"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000024__L0.jpg",
+      "ref": "或或者是说救市了",
+      "teacher2": "或者是说救市了",
+      "pred": "或者是说救市了"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000026__L0.jpg",
+      "ref": "软银景涨1.75%",
+      "teacher2": "软银暴涨1.75%",
+      "pred": "软银暴涨1.75%"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000087__L0.jpg",
+      "ref": "#救币不是来送钱的",
+      "teacher2": "救市不是来送钱的",
+      "pred": "救市不是来送钱的"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000095__L0.jpg",
+      "ref": "救市不会救股股",
+      "teacher2": "救市不会救妖股",
+      "pred": "救市不会救妖股"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000034__L0.jpg",
+      "ref": "我呼呼墓四次",
+      "teacher2": "我呼吁塞四次",
+      "pred": "我呼吁塞四次"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000036__L0.jpg",
+      "ref": "工薪阶层",
+      "teacher2": "工薪阶层",
+      "pred": "工新阶层"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000039__L0.jpg",
+      "ref": "那工薪阶层到资本家",
+      "teacher2": "那工薪阶层到资本家",
+      "pred": "那工新阶层到资本家"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000059__L0.jpg",
+      "ref": "如果他是一个每天按日来",
+      "teacher2": "如果他是一个每天按日来",
+      "pred": "如果他是三个每天按日来"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000064__L0.jpg",
+      "ref": "刚才那个五分钟新",
+      "teacher2": "刚才那个五分钟薪",
+      "pred": "刚才那个五分钟薪"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000074__L0.jpg",
+      "ref": "有一些国家",
+      "teacher2": "有一些国家",
+      "pred": "有些国家"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000108__L0.jpg",
+      "ref": "有的一些人上升到年薪",
+      "teacher2": "有一些人上升到年薪",
+      "pred": "有一些人上升到年薪"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000110__L0.jpg",
+      "ref": "这个心态才从几分钟的耐性到一天的耐性",
+      "teacher2": "这个心态才从几分钟的耐性到一天的耐性",
+      "pred": "这个心态才从风分钟的耐"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000112__L0.jpg",
+      "ref": "这个心态才从几分钟的耐性到一天的耐性",
+      "teacher2": "这个心态才从几分钟的耐性到一天的耐性",
+      "pred": "这个心态才从风分锚的耐"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000115__L0.jpg",
+      "ref": "同志们怎么样培养这个从几分钟到长期",
+      "teacher2": "同志们怎么样培养这个从几分钟到长期",
+      "pred": "同志们怎么样盘满这个从"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000117__L0.jpg",
+      "ref": "这个就是工薪阶层完成蜕变的过程",
+      "teacher2": "这个就是工薪阶层完成蜕变的过程",
+      "pred": "这个就是工新阶层完成蜕"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000119__L0.jpg",
+      "ref": "一万个人",
+      "teacher2": "一万个人",
+      "pred": "万个人"
+    },
+    {
+      "crop": "BV1KgWn68ErU__f_000134__L0.jpg",
+      "ref": "教您怎么疼的一下就行了",
+      "teacher2": "教您怎么咚的一下就行了",
+      "pred": "教您怎么咚的一下就行了"
+    },
+    {
+      "crop": "BV1LTxX6zE39__f_000053__L0.jpg",
+      "ref": "便到他的弱点越来越大",
+      "teacher2": "使到他的弱点越来越大",
+      "pred": "使到他的弱点越来越大"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000016__L0.jpg",
+      "ref": "一小豆腐块的文章后面是",
+      "teacher2": "一小豆腐块的文章后面是",
+      "pred": "一小正腐块的文章后面是"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000023__L0.jpg",
+      "ref": "之后翻开看到我豆腐块那",
+      "teacher2": "之后翻开看到我豆腐块那",
+      "pred": "之后翻开看到我正腐块那"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000023__L1.jpg",
+      "ref": "个文章",
+      "teacher2": "个文章",
+      "pred": "个文高"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000026__L0.jpg",
+      "ref": "咱们不能够浪费报社的拜",
+      "teacher2": "咱们不能够浪费报社的排",
+      "pred": "咱们不能够浪费报社的排"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000047__L0.jpg",
+      "ref": "把文章念给街坊老太能童",
+      "teacher2": "把文章念给街坊老太能懂",
+      "pred": "把文章念给街坊老太能懂"
+    },
+    {
+      "crop": "BV1UZW46DEah__f_000096__L0.jpg",
+      "ref": "是街坊老人都能懂的",
+      "teacher2": "是街坊老太都能懂的",
+      "pred": "是街坊老太都能懂的"
+    },
+    {
+      "crop": "BV1VuWb6AEfu__f_000053__L0.jpg",
+      "ref": "我们跟着全球的些著名",
+      "teacher2": "我们跟着全球的一些著名",
+      "pred": "我们跟着全球的一些著名"
+    },
+    {
+      "crop": "BV1VuWb6AEfu__f_000055__L0.jpg",
+      "ref": "些所谓的大行一起来",
+      "teacher2": "一些所谓的大行一起来",
+      "pred": "一些所谓的大行一起来"
+    },
+    {
+      "crop": "BV1VuWb6AEfu__f_000056__L0.jpg",
+      "ref": "有一个他就跟我说过一句话",
+      "teacher2": "有一个他就跟我说过一句话",
+      "pred": "有一个他就跟我说过一句"
+    },
+    {
+      "crop": "BV1VuWb6AEfu__f_000072__L0.jpg",
+      "ref": "的这个还是是不简单的",
+      "teacher2": "这个还是不简单的",
+      "pred": "这个还是不简单的"
+    },
+    {
+      "crop": "BV1VuWb6AEfu__f_000076__L0.jpg",
+      "ref": "原来二亿件衬衣换一架飞",
+      "teacher2": "原来一亿件衬衣换一架飞",
+      "pred": "原来一亿件衬衣换一架飞"
+    },
+    {
+      "crop": "BV1WSxM6wEXk__f_000001__L0.jpg",
+      "ref": "打打开书的41页喽",
+      "teacher2": "打开书的41页喽",
+      "pred": "打开书的41页喽"
+    },
+    {
+      "crop": "BV1WSxM6wEXk__f_000006__L0.jpg",
+      "ref": "是针对非银资管机构的",
+      "teacher2": "是针对于非银资管机构的",
+      "pred": "是针对于非银资管机构的"
+    }
+  ]
+}

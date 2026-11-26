@@ -1,0 +1,88 @@
+{
+  "split": "test",
+  "n": 8346,
+  "videos": 87,
+  "threads": 4,
+  "charset_size": 2890,
+  "model_fp32": {
+    "n": 8346,
+    "exact": 7789,
+    "exact_rate": 0.933261442607237,
+    "exact_norm": 7838,
+    "exact_norm_rate": 0.9391325185717709,
+    "exact_canon": 7855,
+    "exact_canon_rate": 0.9411694224778336,
+    "digit_subset_n": 1398,
+    "digit_subset_exact": 1322,
+    "digit_subset_rate": 0.9456366237482118,
+    "ref_chars": 92452,
+    "pred_chars": 92298,
+    "edit_distance": 834,
+    "cer": 0.009020897330506641,
+    "cer_canon": 0.007874356422792368,
+    "ms_mean": 171.98191641499548,
+    "ms_p50": 151.17580000514863,
+    "ms_p95": 360.272799996892,
+    "ms_max": 1026.3867000030586,
+    "size_mib": 75.66017436981201,
+    "eval_sec": 1454.7601566314697
+  },
+  "model_fp32_relabel": {
+    "n": 8345,
+    "exact": 8216,
+    "exact_rate": 0.9845416417016177,
+    "ref_chars": 92386,
+    "edit_distance": 248,
+    "cer": 0.002684389409650813
+  },
+  "model_int8": {
+    "n": 8346,
+    "exact": 7789,
+    "exact_rate": 0.933261442607237,
+    "exact_norm": 7838,
+    "exact_norm_rate": 0.9391325185717709,
+    "exact_canon": 7855,
+    "exact_canon_rate": 0.9411694224778336,
+    "digit_subset_n": 1398,
+    "digit_subset_exact": 1322,
+    "digit_subset_rate": 0.9456366237482118,
+    "ref_chars": 92452,
+    "pred_chars": 92297,
+    "edit_distance": 836,
+    "cer": 0.009042530177822005,
+    "cer_canon": 0.007895989270107732,
+    "ms_mean": 70.47848250656189,
+    "ms_p50": 68.58799999463372,
+    "ms_p95": 118.9723000061349,
+    "ms_max": 265.44409999769414,
+    "size_mib": 19.012361526489258,
+    "eval_sec": 598.7355616092682
+  },
+  "model_int8_relabel": {
+    "n": 8345,
+    "exact": 8216,
+    "exact_rate": 0.9845416417016177,
+    "ref_chars": 92386,
+    "edit_distance": 249,
+    "cer": 0.002695213560496179
+  },
+  "int8_vs_fp32_same": {
+    "same": 8343,
+    "n": 8346,
+    "rate": 0.9996405463695184
+  },
+  "latency_crop": {
+    "n": 200,
+    "mean": 73.63601300014125,
+    "p50": 70.12479999684729,
+    "p95": 120.98770000011427,
+    "max": 173.64520000410266
+  },
+  "latency_full_frame": {
+    "n": 200,
+    "mean": 100.99739399993268,
+    "p50": 96.34039999946253,
+    "p95": 174.2171999940183,
+    "max": 259.0473000018392
+  }
+}

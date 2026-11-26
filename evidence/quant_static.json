@@ -1,0 +1,23 @@
+{
+  "n": 2000,
+  "models": {
+    "dynamic": {
+      "file": "model.onnx",
+      "size_mb": 18.87,
+      "exact": 1856,
+      "exact_rate": 92.8,
+      "cer": 1.06,
+      "p50_ms": 15.5,
+      "p95_ms": 24.1
+    },
+    "static": {
+      "file": "model_static.onnx",
+      "size_mb": 36.37,
+      "exact": 1856,
+      "exact_rate": 92.8,
+      "cer": 1.06,
+      "p50_ms": 10.2,
+      "p95_ms": 16.8
+    }
+  }
+}

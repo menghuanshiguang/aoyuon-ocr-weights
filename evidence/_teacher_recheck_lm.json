@@ -1,0 +1,5818 @@
+{
+ "n": 726,
+ "counts": {
+  "teacher_keeps_ref": 250,
+  "teacher_matches_pred": 374,
+  "neither": 102
+ },
+ "rows": [
+  {
+   "crop": "BV14MWR6fESA__f_000007__L0.jpg",
+   "ref": "亡羊补牢未为晚也",
+   "pred": "羊补牢未为晚也",
+   "teacher2": "亡羊补牢未为晚也",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.849
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000013__L0.jpg",
+   "ref": "唱们这个时候要关怀",
+   "pred": "咱们这个时候要关怀",
+   "teacher2": "咱们这个时候要关怀",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.226
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000019__L1.jpg",
+   "ref": "多年了",
+   "pred": "多生了",
+   "teacher2": "多年了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.149
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000027__L0.jpg",
+   "ref": "数二数有谁愿意站出来",
+   "pred": "数一数有谁愿意站出来",
+   "teacher2": "数一数有谁愿意站出来",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000031__L0.jpg",
+   "ref": "沒有人愿意做的",
+   "pred": "没有人愿意做的",
+   "teacher2": "没有人愿意做的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000035__L0.jpg",
+   "ref": "一切一切都是手术刀式的",
+   "pred": "一切一切都是手术力式的",
+   "teacher2": "一切一切都是手术刀式的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.118
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000051__L0.jpg",
+   "ref": "有一个三年级的",
+   "pred": "有一个二年级的",
+   "teacher2": "有一个二年级的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000023__L0.jpg",
+   "ref": "你见过某根土丹利唱空吗",
+   "pred": "你见过某根士丹利唱空吗",
+   "teacher2": "你见过某根士丹利唱空吗",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000027__L0.jpg",
+   "ref": "那些这些一流的投资银行",
+   "pred": "那这些一流的投资银行",
+   "teacher2": "那这些一流的投资银行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.16
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000058__L0.jpg",
+   "ref": "那2000年也没有多少人提醒风险啊",
+   "pred": "那2000年也没有多少人提醒风险呐",
+   "teacher2": "那2000年也没有多少人提醒风险呐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000086__L0.jpg",
+   "ref": "可惜很多人沒有重視",
+   "pred": "可惜很多人没有重视",
+   "teacher2": "可惜很多人没有重视",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000090__L0.jpg",
+   "ref": "他是这么一个目的的",
+   "pred": "他是这么一个目的",
+   "teacher2": "他是这么一个目的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1BeJC6qECQ__f_000031__L0.jpg",
+   "ref": "我们看到外资在上山的时候一路做乡",
+   "pred": "我们看到外资在上山的时候一路做多",
+   "teacher2": "我们看到外资在上山的时候一路做多",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1BeJC6qECQ__f_000087__L0.jpg",
+   "ref": "我們有沒有子彈",
+   "pred": "我们有没有子弹",
+   "teacher2": "我们有没有子弹",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000042__L0.jpg",
+   "ref": "我应该是提出来可能是唯一个吧",
+   "pred": "我应该是提出来可能是唯一一个吧",
+   "teacher2": "我应该是提出来可能是唯一一个吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000084__L0.jpg",
+   "ref": "这个顽疾需要我们去好好的应对",
+   "pred": "这个顽获需要我们去好好的应对",
+   "teacher2": "这个顽疾需要我们去好好的应对",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000100__L0.jpg",
+   "ref": "1块钱就买1块钱开盘",
+   "pred": "1块钱就卖1块钱开盘",
+   "teacher2": "1块钱就卖1块钱开盘",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000140__L0.jpg",
+   "ref": "这个人工智能大模型不要再再腰斩了",
+   "pred": "这个人工智能大模型不要再腰斩了",
+   "teacher2": "这个人工智能大模型不要再腰斩了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.171
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000178__L0.jpg",
+   "ref": "AI的泡泡的问题题",
+   "pred": "AI的泡沫的问题",
+   "teacher2": "AI的泡沫的问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000186__L0.jpg",
+   "ref": "桥水基金创始人达利欧警示",
+   "pred": "标水基金创始人达利欧警示",
+   "teacher2": "桥水基金创始人达利欧警示",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.195
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000199__L0.jpg",
+   "ref": "还有美国前财长罗伯特·鲁宾警告说",
+   "pred": "还有美国前财长罗伯特、鲁案警告说",
+   "teacher2": "还有美国前财长罗伯特·鲁宾警告说",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.141
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000201__L0.jpg",
+   "ref": "还有美国前财长罗伯特·鲁宾警告说",
+   "pred": "还有美国前财长罗伯特、鲁案警告说",
+   "teacher2": "还有美国前财长罗伯特·鲁宾警告说",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000207__L0.jpg",
+   "ref": "美国前财政部长罗伯特·鲁宾",
+   "pred": "美国前财政部长罗伯特鲁案",
+   "teacher2": "美国前财政部长罗伯特·鲁宾",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000225__L0.jpg",
+   "ref": "鲁宾先生是不会说这些泡沫即将爆破的",
+   "pred": "鲁莫先生是不会说这些泡沫即将爆破的",
+   "teacher2": "鲁宾先生是不会说这些泡沫即将爆破的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000233__L0.jpg",
+   "ref": "美国前财政部长罗伯特·鲁宾",
+   "pred": "美国前财政部长罗伯特、鲁莫",
+   "teacher2": "美国前财政部长罗伯特·鲁宾",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000261__L0.jpg",
+   "ref": "因为这个是是一个死循环",
+   "pred": "因为这个是一个死循环",
+   "teacher2": "因为这个是一个死循环",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1D1xv6UEhA__f_000045__L0.jpg",
+   "ref": "经济数据喜优参平",
+   "pred": "经济数据喜忧参半",
+   "teacher2": "经济数据喜忧参半",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1D1xv6UEhA__f_000102__L0.jpg",
+   "ref": "费费平把把自己救佳了了",
+   "pred": "费半把自己救住了",
+   "teacher2": "费半把自己救佳了",
+   "verdict": "neither",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000046__L0.jpg",
+   "ref": "优优次序要搞清楚",
+   "pred": "优先次序要搞清楚",
+   "teacher2": "优先次序要搞清楚",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000050__L0.jpg",
+   "ref": "我还是是尽力的的",
+   "pred": "我还是蛮尽力的",
+   "teacher2": "我还是蛮尽力的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000067__L0.jpg",
+   "ref": "关键有没有潜力数",
+   "pred": "关键有没有潜力救",
+   "teacher2": "关键有没有潜力救",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.187
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000117__L0.jpg",
+   "ref": "兔大头出来了",
+   "pred": "冤大头出来了",
+   "teacher2": "兔大头出来了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000127__L0.jpg",
+   "ref": "他在香港买别墅去了",
+   "pred": "他在香港买别望去了",
+   "teacher2": "他在香港买别墅去了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000179__L0.jpg",
+   "ref": "坤中华",
+   "pred": "快中半",
+   "teacher2": "决中华",
+   "verdict": "neither",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000184__L0.jpg",
+   "ref": "你总会在珊瑚中感受到中华之美",
+   "pred": "会 创业投9:4少钱",
+   "teacher2": "你总会在磅礴中感受到中华之美",
+   "verdict": "neither",
+   "sec": 0.329
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000186__L0.jpg",
+   "ref": "现在北京香格里拉碰撞出古今的作",
+   "pred": "全游",
+   "teacher2": "中共在北京香格里拉碰撞撞伤古今90余",
+   "verdict": "neither",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000033__L0.jpg",
+   "ref": "您说这大气人了吧",
+   "pred": "您说这太气人了吧",
+   "teacher2": "您说这太气人了吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.223
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000040__L0.jpg",
+   "ref": "告诉了同事b",
+   "pred": "告诉了同事心",
+   "teacher2": "告诉了同事b",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000046__L0.jpg",
+   "ref": "他他他他他他他他他他他他他他他他他他他他他他他他他",
+   "pred": "他一告诉他买了",
+   "teacher2": "他一告诉他买了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000076__L0.jpg",
+   "ref": "三到大考他就掉",
+   "pred": "一到大考他就掉",
+   "teacher2": "一到大考他就掉",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.128
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000078__L0.jpg",
+   "ref": "一到大考他就嘴的下跑到前面去了",
+   "pred": "一到大考他就嘣的一下跑到前面去了",
+   "teacher2": "一到大考他就嘣的一下跑到前面去了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.156
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000084__L0.jpg",
+   "ref": "二到股市就不行了",
+   "pred": "一到股市就不行了",
+   "teacher2": "一到股市就不行了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000094__L0.jpg",
+   "ref": "以前不是有那个扫帚吗",
+   "pred": "以前不是有那个扫寻吗",
+   "teacher2": "以前不是有那个扫帚吗",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.199
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000104__L0.jpg",
+   "ref": "有的玻璃心",
+   "pred": "有的破职心",
+   "teacher2": "有的玻璃心",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000002__L0.jpg",
+   "ref": "这里面讲到了二个厚植根",
+   "pred": "这里面讲到了一个厚植根",
+   "teacher2": "这里面讲到了一个厚植根",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000003__L0.jpg",
+   "ref": "这里面讲到了二个厚植根",
+   "pred": "这里面讲到了一个厚植根",
+   "teacher2": "这里面讲到了一个厚植根",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000013__L1.jpg",
+   "ref": "系统性重塑监管理念和",
+   "pred": "”系统性重塑监管理念和",
+   "teacher2": "系统性重塑监管理念和",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000066__L0.jpg",
+   "ref": "很多人要求又要求我看公益",
+   "pred": "很多人要求又要求我看金",
+   "teacher2": "很多人要求又要求我看盆",
+   "verdict": "neither",
+   "sec": 0.151
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000077__L0.jpg",
+   "ref": "我觉得重要的是是一个人的",
+   "pred": "我觉得重要的是一个人的",
+   "teacher2": "我觉得重要的是一个人的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000079__L0.jpg",
+   "ref": "重要的是是一个人的在低谷",
+   "pred": "重要的是一个人的在低谷",
+   "teacher2": "重要的是一个人的在低谷",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV1XmWi6JEKA__f_000001__L0.jpg",
+   "ref": "又很多网友要我看卧室",
+   "pred": "又很多网友要我看那室",
+   "teacher2": "又很多网友要我看卧室",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.256
+  },
+  {
+   "crop": "BV1XmWi6JEKA__f_000016__L0.jpg",
+   "ref": "多多少英雄",
+   "pred": "多少英雄豪杰都是经过了",
+   "teacher2": "多少英雄豪杰都是经过了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000004__L1.jpg",
+   "ref": "(第三版)》",
+   "pred": "(第三版）》",
+   "teacher2": "（第三版）》",
+   "verdict": "neither",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000007__L0.jpg",
+   "ref": "是是是一个个家庭的的投资",
+   "pred": "是一个家庭的投资",
+   "teacher2": "是一个家庭的投资",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000067__L1.jpg",
+   "ref": "愿愿承受这个风险的的",
+   "pred": "愿意承受这个风险的",
+   "teacher2": "愿意承受这个风险的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.243
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000093__L0.jpg",
+   "ref": "你攒了5万",
+   "pred": "你提了5万",
+   "teacher2": "你攒了5万",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.171
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000095__L0.jpg",
+   "ref": "你还可以再攒呀",
+   "pred": "你还可以再撤呀",
+   "teacher2": "你还可以再攒呀",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1cg4c6zExL__f_000092__L0.jpg",
+   "ref": "的发贷款发的多",
+   "pred": "发贷款发的多的",
+   "teacher2": "发贷款发的多的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000015__L0.jpg",
+   "ref": "時時時時時喝一下罐",
+   "pred": "咕咚咕咚咕咚喝下一罐",
+   "teacher2": "咕咚咕咚咕咚喝下一罐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000017__L0.jpg",
+   "ref": "这个胃容量是有限的",
+   "pred": "这个雪容量是有限的",
+   "teacher2": "这个胃容量是有限的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000023__L0.jpg",
+   "ref": "洪洪七公和欧阳锋在斗的时",
+   "pred": "洪七公和欧阳锋在斗的时",
+   "teacher2": "洪七公和欧阳锋在斗的时",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.227
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000025__L0.jpg",
+   "ref": "再这边加大二些",
+   "pred": "再这边加大一些",
+   "teacher2": "再这边加大一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000033__L0.jpg",
+   "ref": "如果这个问题搞清是定",
+   "pred": "如果这个问题搞不清楚",
+   "teacher2": "如果这个问题搞不清楚",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000047__L0.jpg",
+   "ref": "投资",
+   "pred": "",
+   "teacher2": "投资战",
+   "verdict": "neither",
+   "sec": 0.212
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000053__L0.jpg",
+   "ref": "资大",
+   "pred": "",
+   "teacher2": "投资大",
+   "verdict": "neither",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000061__L0.jpg",
+   "ref": "投资！",
+   "pred": "",
+   "teacher2": "投资战",
+   "verdict": "neither",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000005__L0.jpg",
+   "ref": "的原来认购美股的",
+   "pred": "原来认购美股的",
+   "teacher2": "原来认购美股的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000013__L0.jpg",
+   "ref": "是是集体浮亏浮亏了",
+   "pred": "是集体浮亏浮亏了",
+   "teacher2": "是集体浮亏浮亏了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.241
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000023__L0.jpg",
+   "ref": "我是光退市不上上市的哦",
+   "pred": "我是光退市不上市的哦",
+   "teacher2": "我是光退市不上市的哦",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000006__L1.jpg",
+   "ref": "理医生",
+   "pred": "强兵生",
+   "teacher2": "理医生",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.2
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000006__L2.jpg",
+   "ref": "理医生",
+   "pred": "",
+   "teacher2": "理医生",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.226
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000020__L0.jpg",
+   "ref": "绝绝大多数人都不愿意接触",
+   "pred": "绝大多数人都不愿意接触",
+   "teacher2": "绝大多数人都不愿意接触",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000045__L1.jpg",
+   "ref": "点点关怀你总得有吧",
+   "pred": "点关怀你总得有吧",
+   "teacher2": "点关怀你总得有吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000065__L0.jpg",
+   "ref": "这不救了二个人吗",
+   "pred": "这不救了一个人吗",
+   "teacher2": "这不救了一个人吗",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000067__L0.jpg",
+   "ref": "孤独无奈又不知道哪里问",
+   "pred": "孤独无杀又不知道哪里问",
+   "teacher2": "孤独无奈又不知道哪里问",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000082__L1.jpg",
+   "ref": "侯是最需要书的",
+   "pred": "候是最需要书的",
+   "teacher2": "候是最需要书的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000096__L1.jpg",
+   "ref": "第三版)》",
+   "pred": "第三版）》",
+   "teacher2": "《第三版》",
+   "verdict": "neither",
+   "sec": 0.187
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000100__L1.jpg",
+   "ref": "第三版)》",
+   "pred": "第三版）》",
+   "teacher2": "第三版》",
+   "verdict": "neither",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000107__L0.jpg",
+   "ref": "我老公那天买了《李大雪",
+   "pred": "我老公那天买了《李大霄",
+   "teacher2": "我老公那天买了《李大霄",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.167
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000107__L1.jpg",
+   "ref": "投资战略（第三版）给",
+   "pred": "投资战略（第三版）》给",
+   "teacher2": "投资战略（第三版）》给",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000045__L0.jpg",
+   "ref": "而且我向香港方面的同行渠道提醒三个",
+   "pred": "而且我向香港方面的同行渠道提醒一个",
+   "teacher2": "而且我向香港方面的同行渠道提醒一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.15
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000068__L0.jpg",
+   "ref": "搞清清楚了这个道理",
+   "pred": "搞清楚了这个道理",
+   "teacher2": "搞清楚了这个道理",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000077__L0.jpg",
+   "ref": "发个上二年的股息要到年底才发呢",
+   "pred": "发个上一年的股息要到年底才发呢",
+   "teacher2": "发个上一年的股息要到年底才发呢",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000093__L0.jpg",
+   "ref": "是不是可以研究稍微接轨一下",
+   "pred": "是不是可以研究稍微接钟一下",
+   "teacher2": "是不是可以研究稍微接轨一下",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000123__L0.jpg",
+   "ref": "而不是散户朋友喜欢的自认力的好股",
+   "pred": "而不是散户朋友喜欢的自认为的好股",
+   "teacher2": "而不是散户朋友喜欢的自认为的好股",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.236
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000136__L0.jpg",
+   "ref": "这些可能都是死猫吗",
+   "pred": "这些可能都是死猫跳",
+   "teacher2": "这些可能都是死猫跳",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000005__L1.jpg",
+   "ref": "1月14日、3月8日、5日",
+   "pred": "、1月14日、3月3日、5",
+   "teacher2": "、1月14日、3月3日、5",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.169
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000025__L0.jpg",
+   "ref": "那那个没听明白很正常",
+   "pred": "那个没听明白很正常",
+   "teacher2": "那个没听明白很正常",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000050__L1.jpg",
+   "ref": "1849点 2440点 263",
+   "pred": "、1849点、2440点、263",
+   "teacher2": "、1849点、2440点、263",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.298
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000089__L0.jpg",
+   "ref": "大家看看WB",
+   "pred": "大家看看MB",
+   "teacher2": "大家看看WB",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.116
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000095__L0.jpg",
+   "ref": "纳指标签就见顶了",
+   "pred": "纳指跟标普就见顶了",
+   "teacher2": "纳指跟标普就见顶了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.168
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000106__L0.jpg",
+   "ref": "坏坏坏、嘲笑、谩骂、围攻",
+   "pred": "不屑、嘲笑、谩骂、围攻",
+   "teacher2": "不屑、嘲笑、谩骂、围攻",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000128__L0.jpg",
+   "ref": "好客",
+   "pred": "武",
+   "teacher2": "美容",
+   "verdict": "neither",
+   "sec": 0.127
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000172__L0.jpg",
+   "ref": "搞搞清清楚了这个道理理",
+   "pred": "搞清楚了这个道理",
+   "teacher2": "搞清楚了这个道理",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.136
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000002__L0.jpg",
+   "ref": "老师能讲点被拯救的案例",
+   "pred": "老师能讲点被您救的案例",
+   "teacher2": "老师能讲点被拯救的案例",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.216
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000025__L0.jpg",
+   "ref": "连个手指甲缝的成交量都",
+   "pred": "连个手指用缝的成交量都",
+   "teacher2": "连个手指甲缝的成交量都",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.199
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000038__L0.jpg",
+   "ref": "膝盖斩都多了",
+   "pred": "略盖斩都多了",
+   "teacher2": "膝盖斩都多了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.118
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000042__L0.jpg",
+   "ref": "很多股票就剩脚趾甲斩",
+   "pred": "很多股票就剩脚跑甲斩",
+   "teacher2": "很多股票就剩脚趾甲斩",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000082__L0.jpg",
+   "ref": "拍到大腿都已经肿了",
+   "pred": "拍到大腿都已经啪了",
+   "teacher2": "拍到大腿都已经肿了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.129
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000087__L1.jpg",
+   "ref": "投资战略（第三版）",
+   "pred": "投资战略（第三版）》",
+   "teacher2": "投资战略（第三版）》",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000095__L0.jpg",
+   "ref": "那我们拿一本《李大雷投",
+   "pred": "那我们拿一本《李大霄投",
+   "teacher2": "那我们拿一本《李大霄投",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1vG4666E57__f_000019__L0.jpg",
+   "ref": "这这个就非常非常严重了",
+   "pred": "这个就非常非常严重了",
+   "teacher2": "这个就非常非常严重了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV1vG4666E57__f_000023__L0.jpg",
+   "ref": "肯定要揪几个替罪羊出来",
+   "pred": "肯定要揪几个替罪举出来",
+   "teacher2": "肯定要揪几个替罪羊出来",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.167
+  },
+  {
+   "crop": "BV1vG4666E57__f_000103__L0.jpg",
+   "ref": "他的一系列的这个反噬就",
+   "pred": "他的一系列的这个反欧就",
+   "teacher2": "他的一系列的这个反噬就",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.136
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000004__L0.jpg",
+   "ref": "第一个",
+   "pred": "第二个",
+   "teacher2": "第一个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.127
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000006__L0.jpg",
+   "ref": "那这个最短的新闻发布会就体现这二点了",
+   "pred": "那这个最短的新闻发布会就体现这一点了",
+   "teacher2": "那这个最短的新闻发布会就体现这一点了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.151
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000008__L0.jpg",
+   "ref": "只能问 个问题题",
+   "pred": "只能问一个问题",
+   "teacher2": "只能问一个问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000025__L0.jpg",
+   "ref": "的态度还是偏偏度一些的的",
+   "pred": "态度还是偏鹰一些的",
+   "teacher2": "态度还是偏鹰一些的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000027__L0.jpg",
+   "ref": "这个还是践行了这么二个原则",
+   "pred": "这个还是跌行了这么一个原则",
+   "teacher2": "这个还是践行了这么一个原则",
+   "verdict": "neither",
+   "sec": 0.207
+  },
+  {
+   "crop": "BV1QvaP62E1r__f_000119__L0.jpg",
+   "ref": "这种谁起来的这种估值它是不长久的",
+   "pred": "这种堆起来的这种估值它是不长久的",
+   "teacher2": "这种堆起来的这种估值它是不长久的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000118__L0.jpg",
+   "ref": "m个板一步到位之后一地鸡毛",
+   "pred": "n个板一步到位之后一地鸡毛",
+   "teacher2": "n个板一步到位之后一地鸡毛",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000166__L0.jpg",
+   "ref": "大部分的股票都是清风拂面",
+   "pred": "大部分的股票都是清风拼面",
+   "teacher2": "大部分的股票都是清风拂面",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.128
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000040__L0.jpg",
+   "ref": "⑨月份美联储也是全票加息25个基点",
+   "pred": "9月份美联储也是全票加息25个基点",
+   "teacher2": "9月份美联储也是全票加息25个基点",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000075__L0.jpg",
+   "ref": "缩减到每年500亿英镑",
+   "pred": "缩减到每年500亿英势",
+   "teacher2": "缩减到每年500亿英镑",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000077__L0.jpg",
+   "ref": "整个具买不管英国行也好",
+   "pred": "整个其实不管英国央行也好",
+   "teacher2": "整个其实不管英国央行也好",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000116__L0.jpg",
+   "ref": "大的判斷需要做出來的",
+   "pred": "大的判断需要做出来的",
+   "teacher2": "大的判断需要做出来的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.119
+  },
+  {
+   "crop": "BV1n1Ys6sEt2__f_000070__L0.jpg",
+   "ref": "但是我个人点",
+   "pred": "但是我个人观点",
+   "teacher2": "但是我个人观点",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.111
+  },
+  {
+   "crop": "BV1n1Ys6sEt2__f_000128__L0.jpg",
+   "ref": "的他也不分红了的了",
+   "pred": "他也不分红的了",
+   "teacher2": "他也不分红的了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.138
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000019__L0.jpg",
+   "ref": "这次3,000亿元就能够有4万亿元这样一个",
+   "pred": "这次3,000亿元就能够有4万亿元这样的一个",
+   "teacher2": "这次3,000亿元就能够有4万亿元这样的一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000026__L0.jpg",
+   "ref": "也对一揽子的金融机构",
+   "pred": "也对一批子的金融机构",
+   "teacher2": "也对一揽子的金融机构",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000033__L0.jpg",
+   "ref": "它会摊薄",
+   "pred": "它会拔薄",
+   "teacher2": "它会摊薄",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000079__L0.jpg",
+   "ref": "政策的扶持和支持是明确的",
+   "pred": "政策的抹持和支持是明确的",
+   "teacher2": "政策的扶持和支持是明确的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000083__L0.jpg",
+   "ref": "从12:34 我们一切看油",
+   "pred": "从12.34 我们一切看油",
+   "teacher2": "从12:34 我们一切看油",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000058__L0.jpg",
+   "ref": "变成了三个涨多跌少",
+   "pred": "变成了一个涨多跌少",
+   "teacher2": "变成了一个涨多跌少",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.2
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000127__L0.jpg",
+   "ref": "来决定这个反弹的性质是怎么个级别",
+   "pred": "来决定这个反弹的性质是怎么一个级别",
+   "teacher2": "来决定这个反弹的性质是怎么一个级别",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000134__L0.jpg",
+   "ref": "急钱差股就要稍谨慎二点",
+   "pred": "急钱差股就要稍谨慎一点",
+   "teacher2": "急钱差股就要稍谨慎一点",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.167
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000151__L0.jpg",
+   "ref": "首届“芯价值·源自资本创新大会",
+   "pred": "营售涨涨场资",
+   "teacher2": "上市公司高质量发展与水生态创新大会 首届“芯价值·重办”盛",
+   "verdict": "neither",
+   "sec": 0.195
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000152__L0.jpg",
+   "ref": "标志着全国统一监管体系的初步建立",
+   "pred": "标志全国一业性系的初步上证",
+   "teacher2": "标志着全国统一监管体系的初步建立",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000153__L0.jpg",
+   "ref": "首屈1",
+   "pred": "00",
+   "teacher2": "首三么",
+   "verdict": "neither",
+   "sec": 0.111
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000155__L0.jpg",
+   "ref": "分散试点走向规范运作",
+   "pred": "分数焦走向规范运作",
+   "teacher2": "人分散试点走向规范运作",
+   "verdict": "neither",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000157__L0.jpg",
+   "ref": "是拓荒奠基的岁月",
+   "pred": "是拓养募基的岁月",
+   "teacher2": "是拓荒奠基的岁月",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000158__L0.jpg",
+   "ref": "股份制改革破土萌芽",
+   "pred": "股份制改革破士弱穿",
+   "teacher2": "股份制改革破土萌芽",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.169
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000160__L0.jpg",
+   "ref": "零构建",
+   "pred": "从零构建",
+   "teacher2": "从零构建",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000008__L0.jpg",
+   "ref": "那么你可能错过了一场",
+   "pred": " 那么你可能错过了一场",
+   "teacher2": "Zhan | 那么你可能错过了一场",
+   "verdict": "neither",
+   "sec": 0.218
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000009__L0.jpg",
+   "ref": "所谓真正的股市活久见",
+   "pred": " 所谓真正的股市活久见",
+   "teacher2": "所谓真正的股市活久见",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000016__L0.jpg",
+   "ref": "指数从高点几乎腰斩",
+   "pred": " 指数从高点点几乎腰斩",
+   "teacher2": "指数从高点几乎腰斩",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000024__L0.jpg",
+   "ref": "欢迎来到今天的直播间",
+   "pred": " 欢迎来到今天的直播间",
+   "teacher2": "欢迎来到今天的直播间",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000026__L0.jpg",
+   "ref": "Zhan | 这档直播节目上半场的主持人权小星",
+   "pred": "的这档直播节目上半场的主持人权小星",
+   "teacher2": "Zhan | 这档直播节目上半场的主持人权小星",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.181
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000029__L0.jpg",
+   "ref": "首尔星河湾",
+   "pred": "首n 啊啊",
+   "teacher2": "首尔星河湾",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000031__L0.jpg",
+   "ref": "Zhan | 前券商首席经济学家李大霄老师",
+   "pred": " 前券商首席经济学家李大霄老师",
+   "teacher2": "Zhan | 前券商首席经济学家李大霄老师",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000034__L0.jpg",
+   "ref": "Zhan I 好一位是从韩国社会内部观察",
+   "pred": " 好一位是从韩国社会内部观察",
+   "teacher2": "Zhan | 好一位是从韩国社会内部观察",
+   "verdict": "neither",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000036__L0.jpg",
+   "ref": "Zhan I 松松企划社 松松老师",
+   "pred": " 松松企划社松松老师",
+   "teacher2": "Zhan | 松松企划社 松松老师",
+   "verdict": "neither",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000039__L0.jpg",
+   "ref": "Zhan | “谁是理财王”的冠军Zhan老师",
+   "pred": "的 “谁是理财王”的冠军2 an老师",
+   "teacher2": "Zhan “谁是理财王”的冠军Zhan老师",
+   "verdict": "neither",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000044__L0.jpg",
+   "ref": "帮我们扒开表象来看本质",
+   "pred": "帮我们挑开表象来看本质",
+   "teacher2": "帮我们扒开表象来看本质",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000046__L0.jpg",
+   "ref": "Zhan I 我想先问一下李老师",
+   "pred": " 我想先问一下李老师",
+   "teacher2": "Zhan I 我想先问一下李老师",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000054__L0.jpg",
+   "ref": "Zhan | 万丈高楼平地起",
+   "pred": " 万过高楼平地起",
+   "teacher2": "万丈高楼平地起",
+   "verdict": "neither",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000056__L0.jpg",
+   "ref": "Zhan | 最大的感受是什么",
+   "pred": " 最大的感受是什么",
+   "teacher2": "Zhan | 最大的感受是什么",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000071__L0.jpg",
+   "ref": "李大霄",
+   "pred": "李本霄",
+   "teacher2": "李大霄",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.118
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000076__L0.jpg",
+   "ref": "华尔街的钱从韩国是完美的撒退了",
+   "pred": "华尔街的钱从韩国是完美的撤退了",
+   "teacher2": "华尔街的钱从韩国是完美的撤退了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000079__L0.jpg",
+   "ref": "李大霄",
+   "pred": "李本霄",
+   "teacher2": "李大霄",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000083__L1.jpg",
+   "ref": "转移到了加杠杆的散尸",
+   "pred": "转移到了加杠杆的散户",
+   "teacher2": "转移到了加杠杆的散户",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000096__L0.jpg",
+   "ref": "Zhan | 韩国股市的一个低门槛的高杠杆产品",
+   "pred": "的韩国股市的一个低门槛的高杠杆产品",
+   "teacher2": "Zhan | 韩国股市的一个低门槛的高杠杆产品",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.227
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000101__L0.jpg",
+   "ref": "Zhan I 那这个问题",
+   "pred": " 那这个问题",
+   "teacher2": "Zhan 那这个问题",
+   "verdict": "neither",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000103__L0.jpg",
+   "ref": "Zhan I 就是韩国的这些股民",
+   "pred": " 就是韩国的这些股民",
+   "teacher2": "Zhan1就是韩国的这些股民",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000105__L0.jpg",
+   "ref": "甚至看到了这种",
+   "pred": " 甚至看到了这种",
+   "teacher2": "Zhan 甚至看到了这种",
+   "verdict": "neither",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000107__L0.jpg",
+   "ref": "Zhan | 其实我研究那个李在明有十多年了吧",
+   "pred": "其实我研究那个李在明有十多年了吧",
+   "teacher2": "Zhan | 其实我研究那个李在明有十多年了吧",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000109__L0.jpg",
+   "ref": "他的的政是是可预见的",
+   "pred": "他的政策是可预见的",
+   "teacher2": "他的政策是可预见的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.255
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000115__L0.jpg",
+   "ref": "Zhan I 因为政治是最上层的一个阶层",
+   "pred": " 因为政治是最上层的一个阶层",
+   "teacher2": "Zhan | 因为政治是最上层的一个阶层",
+   "verdict": "neither",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000117__L0.jpg",
+   "ref": "李在明政府运营国家的底层逻辑与普通老百姓的价值观之间",
+   "pred": "李在政府运营国家的底层逻辑与普通老百姓的价值观之",
+   "teacher2": "李在明政府运营国家的底层逻辑与普通老百姓的价值观之间",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000119__L0.jpg",
+   "ref": "Zhan I 不是说他是韩国人就很懂李在明",
+   "pred": " 不是说他是韩国人就很懂李在明",
+   "teacher2": "Zhan 不是说他是韩国人就很懂李在明",
+   "verdict": "neither",
+   "sec": 0.187
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000135__L0.jpg",
+   "ref": "产大群众价值观",
+   "pred": "2 广大群众价值观",
+   "teacher2": "广大群众价值观",
+   "verdict": "neither",
+   "sec": 0.187
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000137__L0.jpg",
+   "ref": "Zhan I 百试不爽的就是地方消费券",
+   "pred": " 百试不爽的就是地方消费券",
+   "teacher2": "百试不爽的就是地方消费券",
+   "verdict": "neither",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000141__L0.jpg",
+   "ref": "就最低工资就肯定是要上涨的",
+   "pred": " 就最低工资就肯定是要上涨的",
+   "teacher2": "Zhan | 就最低工资就肯定是要上涨的",
+   "verdict": "neither",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000143__L0.jpg",
+   "ref": "就必须要流通起来",
+   "pred": " 就必须要流通起来",
+   "teacher2": "就必须要流通起来",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.141
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000145__L0.jpg",
+   "ref": "Zhan | 宏观经济就整体大盘",
+   "pred": " 宏观经济就整体大盘",
+   "teacher2": "Zhan | 宏观经济就整体大盘",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000148__L0.jpg",
+   "ref": "是不存在经济剥削的",
+   "pred": "是不存在经济划削的",
+   "teacher2": "是不存在经济剥削的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000154__L0.jpg",
+   "ref": "毕竟经济不是永动机",
+   "pred": " 毕竟经济不是永动机",
+   "teacher2": "毕竟经济不是永动机",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000156__L0.jpg",
+   "ref": "Zhan I 你哪来的动力",
+   "pred": " 你哪来的动力",
+   "teacher2": "Zhan | 你哪来的动力",
+   "verdict": "neither",
+   "sec": 0.217
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000158__L0.jpg",
+   "ref": "或者是成为中产是错的",
+   "pred": " 或者是成为中产是错的",
+   "teacher2": "或者是成为中产是错的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000159__L0.jpg",
+   "ref": "Zhan I 他的经济理论的底层逻辑是这样的",
+   "pred": "2 他的经济理论的底层逻辑是这样的",
+   "teacher2": "Zhan)他的经济理论的底层逻辑是这样的",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000166__L0.jpg",
+   "ref": "我要给这个大家讲一下",
+   "pred": " 我要给这个大家讲一下",
+   "teacher2": "Zhan！我要给这个大家讲一下",
+   "verdict": "neither",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000168__L0.jpg",
+   "ref": "来简单说一下",
+   "pred": " 来简单说一下",
+   "teacher2": "Zhan！来简单说一下",
+   "verdict": "neither",
+   "sec": 0.272
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000174__L0.jpg",
+   "ref": "英伟达GPU协议的这么一个HBM",
+   "pred": "英伟达GPI协议的这么一个IBM",
+   "teacher2": "英伟达GPU协议的这么一个HBM",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.227
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000176__L0.jpg",
+   "ref": "所以它又赶上了",
+   "pred": " 所以它又赶上了",
+   "teacher2": "Zhan 所以它又赶上了",
+   "verdict": "neither",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000178__L0.jpg",
+   "ref": "你不管是OpenAi Cluade",
+   "pred": "2 你不管是OpenAICulate",
+   "teacher2": "Zhan | 你不管是OpenAI Cluade",
+   "verdict": "neither",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000179__L0.jpg",
+   "ref": "还是这个国内内外的",
+   "pred": " 还是这个国内国外的",
+   "teacher2": "还是这个国内国外的",
+   "verdict": "neither",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000181__L0.jpg",
+   "ref": "Zhan | 你买操作台",
+   "pred": " 你买操作合",
+   "teacher2": "你买操作台",
+   "verdict": "neither",
+   "sec": 0.246
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000187__L0.jpg",
+   "ref": "我们就能买吗",
+   "pred": " 我们就能买吗",
+   "teacher2": "我们就能买吗",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.182
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000197__L0.jpg",
+   "ref": "更是这个凶险万分",
+   "pred": "2 更是这个凶险万分",
+   "teacher2": "Zhan！更是这个凶险万分",
+   "verdict": "neither",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000199__L0.jpg",
+   "ref": "Zhan I 那么其实刚才Zhan老师",
+   "pred": " 那么其实刚才2 an老师",
+   "teacher2": "Zhan！那么其实刚才Zhan老师",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000201__L0.jpg",
+   "ref": "Zhan I 它的一个基本的一个发展逻辑",
+   "pred": " 它的一个基本的一个发展逻辑",
+   "teacher2": "Zhan | 它的一个基本的一个发展逻辑",
+   "verdict": "neither",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000203__L0.jpg",
+   "ref": "那我就想把问题再给",
+   "pred": " 那我就想把问题再给",
+   "teacher2": "Zhan | 那我就想把问题再给",
+   "verdict": "neither",
+   "sec": 0.276
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000205__L0.jpg",
+   "ref": "今天这个标题我们叫最美的夏天嘛",
+   "pred": "今天这个标题我们叫最美的复天嘛",
+   "teacher2": "今天这个标题我们叫最美的夏天嘛",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.216
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000208__L0.jpg",
+   "ref": "Zhan | 从一个狂欢到狂跌到道歉这个过程",
+   "pred": " 从一个狂欢到狂跌到道歉这个过程",
+   "teacher2": "Zhan | 从一个狂欢到狂跌到道歉这个过程",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.215
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000210__L0.jpg",
+   "ref": "Zhan | 是否也之前也有一些其他的案例",
+   "pred": " 是否也之前也有一些其他的案例",
+   "teacher2": "Zhan | 是否也之前也有一些其他的案例",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000212__L0.jpg",
+   "ref": "是否有其他股票案例",
+   "pred": "否有其他股票案例",
+   "teacher2": "是否有其他股票案例",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000225__L0.jpg",
+   "ref": "但是他去杠杆的时候",
+   "pred": "码但是他去杠杆的时候",
+   "teacher2": "但是他去杠杆的时候",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.211
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000247__L1.jpg",
+   "ref": "那么现在一收",
+   "pred": "那么现在收",
+   "teacher2": "那么现在一收",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.216
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000254__L0.jpg",
+   "ref": "就是在晴天给伞",
+   "pred": "就是在晴天给",
+   "teacher2": "就是在晴天给伞",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000264__L0.jpg",
+   "ref": "就是我们的舆论控制。",
+   "pred": "就是我们的舆论控制",
+   "teacher2": "就是我们的舆论控制",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000266__L0.jpg",
+   "ref": "我们自己的本土一定要",
+   "pred": "我们自己的本士一定要",
+   "teacher2": "我们自己的本土一定要",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000270__L0.jpg",
+   "ref": "我们有强大的一个奥论给它对抗",
+   "pred": "我们有强大的一个舆论给它对抗",
+   "teacher2": "我们有强大的一个舆论给它对抗",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.254
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000271__L1.jpg",
+   "ref": "而且本土的券商",
+   "pred": "而且本士的券商",
+   "teacher2": "而且本土的券商",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000280__L0.jpg",
+   "ref": "Zhan I 那么上半场最后一个问题",
+   "pred": " 那么上半场最后一个问题",
+   "teacher2": "Zhan | 那么上半场最后一个问题",
+   "verdict": "neither",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000282__L0.jpg",
+   "ref": "就是崩盘以及这个",
+   "pred": " 就是崩盘以及这个",
+   "teacher2": "就是崩盘以及这个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.136
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000288__L0.jpg",
+   "ref": "我认为股市对于A行业",
+   "pred": " 我认为股市对于AI行业",
+   "teacher2": "Zhan I 我认为股市对于AI行业",
+   "verdict": "neither",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000289__L0.jpg",
+   "ref": "Zhan I 是可以说是毫无影响",
+   "pred": "2 是可以说是毫无影响",
+   "teacher2": "Zhan} 是可以说是毫无影响",
+   "verdict": "neither",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000291__L0.jpg",
+   "ref": "Zhan | 当前这种程度的股市波动可以影响的",
+   "pred": "当前这种程度的股市波动可以影响的",
+   "teacher2": "Zhan | 当前这种程度的股市波动可以影响的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000293__L0.jpg",
+   "ref": "Zhan | 你如果说是像以前那种大的金融危",
+   "pred": "的 你如果说是像以前那种大的金融危机",
+   "teacher2": "Zhan 你如果说是像以前那种大的金融危机",
+   "verdict": "neither",
+   "sec": 0.226
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000295__L0.jpg",
+   "ref": "还是有点太九牛三毛了",
+   "pred": " 还是有点太九牛一毛了",
+   "teacher2": "Zhan！还是有点太牛毛了",
+   "verdict": "neither",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000297__L0.jpg",
+   "ref": "Zhan I 依然就是AI高度发展的时代",
+   "pred": "的 依然就是AI高度发展的时代",
+   "teacher2": "依然就是AI高度发展的时代",
+   "verdict": "neither",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000306__L0.jpg",
+   "ref": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "pred": "2pan博士讲的一个产业的车轮是滚滚向前的",
+   "teacher2": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000308__L0.jpg",
+   "ref": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "pred": "2pan博士讲的一个产业的车轮是滚滚向前的",
+   "teacher2": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000312__L0.jpg",
+   "ref": "高点 所以我们现在从7月29日开始",
+   "pred": "底所以我们现在从7月29日开始",
+   "teacher2": "高点 所以我们现在从7月29日开始",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000314__L0.jpg",
+   "ref": "高点 第一轮反弹 第二轮反弹 快速反弹 震荡",
+   "pred": "我们步入了一个反弹周期",
+   "teacher2": "高点 第一轮 第二个反弹周期 快速反弹 震落",
+   "verdict": "neither",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000333__L0.jpg",
+   "ref": "就最激烈的第一波强制平仓我感觉是已经过去了",
+   "pred": "就最激烈的第点波强制平仓我感觉是已经过去了",
+   "teacher2": "就最激烈的第一波强制平仓我感觉是已经过去了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000335__L0.jpg",
+   "ref": "Zha深层结构来看的话",
+   "pred": "深层结构来看的话",
+   "teacher2": "Zha深层结构来看的话",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000337__L0.jpg",
+   "ref": "Zhan | 还早着我感觉",
+   "pred": "还早着我感觉",
+   "teacher2": "Zhan!还早着我感觉",
+   "verdict": "neither",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000348__L0.jpg",
+   "ref": "Zhan还有韩美半导体",
+   "pred": "还有韩美半导体",
+   "teacher2": "Zhan还有韩美半导体",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000356__L0.jpg",
+   "ref": "Zhan就7月末断融之后",
+   "pred": "就7月未断融之后",
+   "teacher2": "Zhen就7月末断融之后",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000368__L0.jpg",
+   "ref": "毅然决然地踏入了这样很浅显的陷阱之中",
+   "pred": "毅然决然地踏入了这样很为显的陷阱之中",
+   "teacher2": "毅然决然地踏入了这样很浅显的陷阱之中",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000386__L1.jpg",
+   "ref": "这个咱们有一句古话",
+   "pred": "这个咱们有一句占话",
+   "teacher2": "这个咱们有一句古话",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000401__L1.jpg",
+   "ref": "它是裹挟着你上去的",
+   "pred": "它是基快着你上去的",
+   "teacher2": "它是裹挟着你上去的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.215
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000416__L0.jpg",
+   "ref": "这种巨大的这种力量裹挟的",
+   "pred": "这种巨大的这种力量零快的",
+   "teacher2": "这种巨大的这种力量裹挟的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000438__L1.jpg",
+   "ref": "旁边的叔叔妈妈也好",
+   "pred": "穿边的大知大好也好",
+   "teacher2": "旁边的大叔大妈也好",
+   "verdict": "neither",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000455__L0.jpg",
+   "ref": "就我感觉伪分散的一个投资",
+   "pred": "就我感觉为分散的一个投资",
+   "teacher2": "就我感觉伪分散的一个投资",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000457__L0.jpg",
+   "ref": "Zhan他们买三星电子",
+   "pred": "他们买三星电子",
+   "teacher2": "Zhan他们买三星电子",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000475__L0.jpg",
+   "ref": "对A股和全球投资的启示",
+   "pred": "对A股全球投资的",
+   "teacher2": "对A股和全球投资的启示",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000503__L0.jpg",
+   "ref": "它是比这个要提早好好的",
+   "pred": "它是比这个要提早好多的",
+   "teacher2": "它是比这个要提早好多的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000521__L0.jpg",
+   "ref": "我们就就能够依次看到全球各个市场",
+   "pred": "我们就能够依次看到全球各个市场",
+   "teacher2": "我们就能够依次看到全球各个市场",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000547__L0.jpg",
+   "ref": "最终你只能成为市场清算的流动性的一个蚂蚁",
+   "pred": "最终你只能成为市场清算的流动性的一个吗",
+   "teacher2": "最终你只能成为市场清算的流动性的一个蚂蚁",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000549__L0.jpg",
+   "ref": "他们自己也自嘲说是蚂蚁嘛",
+   "pred": "他们自己也自嘲说是吗快嘛",
+   "teacher2": "他们自己也自嘲说是蚂蚁嘛",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000581__L1.jpg",
+   "ref": "向Zhan博士学习一下",
+   "pred": "向2han博士学习一下",
+   "teacher2": "向Zhan博士学习一下",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000584__L0.jpg",
+   "ref": "个是要警惕杠杆",
+   "pred": "一个是要警惕杠杆",
+   "teacher2": "一个是要警惕杠杆",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000588__L0.jpg",
+   "ref": "闲散的资金去进行投资",
+   "pred": "散的资金去进行投资",
+   "teacher2": "闲散的资金去进行投资",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.234
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000014__L0.jpg",
+   "ref": "海力士暴涨6%不是推荐",
+   "pred": "海力士暴涨6% 不是推荐",
+   "teacher2": "海力士暴涨6% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000016__L0.jpg",
+   "ref": "现代暴涨3.44%不是推荐",
+   "pred": "现代暴涨3.44% 不是推荐",
+   "teacher2": "现代暴涨3.44% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000035__L0.jpg",
+   "ref": "跟2026年1月29日5.600美元/盎司形成了一个完",
+   "pred": "跟2026年1月29日5,600美元/盎司形成了一个完",
+   "teacher2": "跟2026年1月29日5,600美元/盎司形成了一个完",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.211
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000037__L0.jpg",
+   "ref": "我生续发了三个视频提醒贵金属将要巨震",
+   "pred": "我连续发了三个视频提醒贵金属将要巨震",
+   "teacher2": "我连续发了三个视频提醒贵金属将要巨震",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000084__L0.jpg",
+   "ref": "我们就每天要跟大家读",
+   "pred": "我们就每天要跟大家读一下",
+   "teacher2": "我们就每天要跟大家读一下",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000128__L0.jpg",
+   "ref": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "pred": "在其他的股票反弹的时候稍微调整一下不是推荐",
+   "teacher2": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.234
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000130__L0.jpg",
+   "ref": "“这个是要注意的的",
+   "pred": "这个是要注意的",
+   "teacher2": "这个是要注意的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.103
+  },
+  {
+   "crop": "BV1Qiuz6WE7t__f_000019__L0.jpg",
+   "ref": "的的的恒指出现调整",
+   "pred": "今天的恒指出现了调整",
+   "teacher2": "今天的恒指出现了调整",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV1Qiuz6WE7t__f_000093__L0.jpg",
+   "ref": "我们就将书中的内容每天跟大家读下",
+   "pred": "我们就将书中的内容每天跟大家读一下",
+   "teacher2": "我们就将书中的内容每天跟大家读一下",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000015__L0.jpg",
+   "ref": "比上周的情況要好一些",
+   "pred": "比上周的情况要好一些",
+   "teacher2": "比上周的情况要好一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000033__L0.jpg",
+   "ref": "软银大涨2.7% 不是推荐",
+   "pred": "软银大涨2.7%不是推荐",
+   "teacher2": "软银大涨2.7% 不是推荐",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000034__L0.jpg",
+   "ref": "钦银大涨2.7% 不是推荐",
+   "pred": "软银大涨2.7%不是推荐",
+   "teacher2": "软银大涨2.7% 不是推荐",
+   "verdict": "neither",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000035__L0.jpg",
+   "ref": "海力士暴涨3%不是推荐",
+   "pred": "海力士暴涨3% 不是推荐",
+   "teacher2": "海力士暴涨3% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000037__L0.jpg",
+   "ref": "三星电子暴涨2.9%不是推荐",
+   "pred": "三星电子暴涨2.9% 不是推荐",
+   "teacher2": "三星电子暴涨2.9% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000038__L0.jpg",
+   "ref": "三星电机跌0.88%，不是推荐",
+   "pred": "三星电机跌0.88%不是推荐",
+   "teacher2": "三星电机跌0.88% 不是推荐",
+   "verdict": "neither",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000039__L0.jpg",
+   "ref": "三星电机跌0.88%，不是推荐",
+   "pred": "三星电机跌0.88%不是推荐",
+   "teacher2": "三星电机跌0.88% 不是推荐",
+   "verdict": "neither",
+   "sec": 0.195
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000040__L0.jpg",
+   "ref": "现代汽车小涨0.36%不是推荐",
+   "pred": "现代汽车小涨0.36% 不是推荐",
+   "teacher2": "现代汽车小涨0.36% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.284
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000051__L0.jpg",
+   "ref": "银行小涨2.22%不是推荐",
+   "pred": "银行小涨2.22% 不是推荐",
+   "teacher2": "银行小涨2.22% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000053__L0.jpg",
+   "ref": "保险大涨1.26%不是推荐",
+   "pred": "保险大涨1.26% 不是推荐",
+   "teacher2": "保险大涨1.26% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000024__L0.jpg",
+   "ref": "我仿佛看到了小熊向我们走来悠悠的身影",
+   "pred": "我仿佛看到了小熊向我们走来憨憨的身影",
+   "teacher2": "我仿佛看到了小熊向我们走来憨憨的身影",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000037__L0.jpg",
+   "ref": "是住我闻到了牛味的时候选择了逃跑",
+   "pred": "是在我闻到了牛味的时候选择了逃跑",
+   "teacher2": "是在我闻到了牛味的时候选择了逃跑",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000086__L0.jpg",
+   "ref": "或者是岌岌可危的",
+   "pred": "或者是发发可危的",
+   "teacher2": "或者是岌岌可危的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000011__L0.jpg",
+   "ref": "家族里 儿子好像也发",
+   "pred": "家族里儿子好像也发",
+   "teacher2": "家族里 儿子好像也发",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000073__L0.jpg",
+   "ref": "但是爆仑的是每天都发生的",
+   "pred": "但是爆仓的是每天都发生的",
+   "teacher2": "但是爆仓的是每天都发生的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.129
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000115__L0.jpg",
+   "ref": "就是经过无数的捧打",
+   "pred": "就是经过无数的摔打",
+   "teacher2": "就是经过无数的摔打",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.126
+  },
+  {
+   "crop": "BV1fuK265EnN__f_000042__L0.jpg",
+   "ref": "我們得要抓手",
+   "pred": "我们得要抓手",
+   "teacher2": "我们得要抓手",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.113
+  },
+  {
+   "crop": "BV1fuK265EnN__f_000051__L0.jpg",
+   "ref": "救币和安抚爆仓的投资者两手其实都要做的",
+   "pred": "救市和安抚爆仓的投资者两手其实都要做的",
+   "teacher2": "救市和安抚爆仓的投资者两手其实都要做的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000052__L0.jpg",
+   "ref": "像龙二龙二这样的一个反弹也是非常明显",
+   "pred": "像龙一龙二这样的一个反弹也是非常明显",
+   "teacher2": "像龙一龙二这样的一个反弹也是非常明显",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000082__L0.jpg",
+   "ref": "这个是是定要牢记的的",
+   "pred": "这个是一定要牢记的",
+   "teacher2": "这个是一定要牢记的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.114
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000106__L0.jpg",
+   "ref": "市场的急速下行和今天的剧烈反弹的亏照吗",
+   "pred": "市场的急速下行和今天的剧烈反弹的写照吗",
+   "teacher2": "市场的急速下行和今天的剧烈反弹的写照吗",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000027__L0.jpg",
+   "ref": "都是使您上当的的",
+   "pred": "都是使您上当的",
+   "teacher2": "都是使您上当的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.149
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000044__L0.jpg",
+   "ref": "达到美国太空探索技术公司上市的目",
+   "pred": "达到美国太空探索技术公司上市的目的",
+   "teacher2": "达到美国太空探索技术公司上市的目的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000052__L0.jpg",
+   "ref": "达到open AI和美国人工智能大模型上市的目的",
+   "pred": "达到openAI和美国人工智能大模型上市的目的",
+   "teacher2": "达到open AI和美国人工智能大模型上市的目的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000096__L0.jpg",
+   "ref": "我高管管而皇之减持的",
+   "pred": "我高管堂而皇之减持的",
+   "teacher2": "我高管堂而皇之减持的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000035__L0.jpg",
+   "ref": "这个就是危机的刺破美股泡沫的一根钉",
+   "pred": "这个就是危机的刺破美股泡沫的一根针",
+   "teacher2": "这个就是危机的刺破美股泡沫的一根针",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000041__L0.jpg",
+   "ref": "这根针是比较锋利的的",
+   "pred": "这根针是比较锋利的",
+   "teacher2": "这根针是比较锋利的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000126__L0.jpg",
+   "ref": "跟家家谈谈电影",
+   "pred": "跟大家谈谈电影",
+   "teacher2": "跟大家谈谈电影",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.171
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000012__L0.jpg",
+   "ref": "跟随政府入股的投资者赚的盆满钵满",
+   "pred": "跟随政府入股的投资者赚的金满本满",
+   "teacher2": "跟随政府入股的投资者赚的盆满钵满",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.212
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000056__L0.jpg",
+   "ref": "再加上沃仟先生讲话之后",
+   "pred": "再加上沃什先生讲话之后",
+   "teacher2": "再加上沃什先生讲话之后",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000058__L0.jpg",
+   "ref": "美美债收益率的飙涨",
+   "pred": "美债收益率的飙涨",
+   "teacher2": "美债收益率的飙涨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000091__L0.jpg",
+   "ref": "越来越多的掣肘",
+   "pred": "越来越多的掣时",
+   "teacher2": "越来越多的掣肘",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.102
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000100__L0.jpg",
+   "ref": "这个就是一个系列的麻烦的开始",
+   "pred": "这个就是一个一系列的麻烦的开始",
+   "teacher2": "这个就是一个一系列的麻烦的开始",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.112
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000101__L0.jpg",
+   "ref": "那我們研判其他的",
+   "pred": "那我们研判其他的",
+   "teacher2": "那我们研判其他的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.103
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000011__L0.jpg",
+   "ref": "第三个巴菲特对当下美股市场投机泛滥的现",
+   "pred": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "teacher2": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000018__L0.jpg",
+   "ref": "想要挖掘真实投资价值标的很难",
+   "pred": "想要挖拥真实投资价值标的很难",
+   "teacher2": "想要挖掘真实投资价值标的很难",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000044__L0.jpg",
+   "ref": "作为终身践行价值投资的投资者",
+   "pred": "作为终身跟行价值投资的投资者",
+   "teacher2": "作为终身践行价值投资的投资者",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.14
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000052__L0.jpg",
+   "ref": "多到让人应接不暇",
+   "pred": "多到让人应接不假",
+   "teacher2": "多到让人应接不暇",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000058__L0.jpg",
+   "ref": "他进一步剖析市场投机风气根深蒂固的底层",
+   "pred": "他进一步部析市场投机风气根深固的底层",
+   "teacher2": "他进一步剖析市场投机风气根深蒂固的底层",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000060__L0.jpg",
+   "ref": "他进一步剖析市场投机风气根深蒂固的底层",
+   "pred": "他进一步部析市场投机风气根深固的底层",
+   "teacher2": "他进一步剖析市场投机风气根深蒂固的底层",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000017__L0.jpg",
+   "ref": "心中已经形成了二个",
+   "pred": "心中已经形成了一个",
+   "teacher2": "心中已经形成了一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000019__L0.jpg",
+   "ref": "车不可破的上涨的这样的一个印象",
+   "pred": "牢不可破的上涨的这样的一个印象",
+   "teacher2": "牢不可破的上涨的这样的一个印象",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000087__L0.jpg",
+   "ref": "不要听他们吹的天花乱",
+   "pred": "不要听他们吹的天花乱坠",
+   "teacher2": "不要听他们吹的天花乱坠",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000162__L0.jpg",
+   "ref": "的因因书到书的的少少了",
+   "pred": "因为拿到书的人太少了",
+   "teacher2": "因为拿到书的人太少了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000111__L0.jpg",
+   "ref": "我们有可能周一在这个",
+   "pred": "我们有可能周二在这个",
+   "teacher2": "我们有可能周一在这个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000010__L0.jpg",
+   "ref": "其中中后台非客户接触岗位者当其冲",
+   "pred": "其中中后台非客户接触岗位首当其冲",
+   "teacher2": "其中中后台非客户接触岗位首当其冲",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000013__L0.jpg",
+   "ref": "还是人比较好所以前台他栽不动",
+   "pred": "还是人比较好所以前台他裁不动",
+   "teacher2": "还是人比较好所以前台他裁不动",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000047__L0.jpg",
+   "ref": "它的总量技术进步它会淘汰人",
+   "pred": "它的总量技术进步它会流入人",
+   "teacher2": "它的总量技术进步它会淘汰人",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000090__L0.jpg",
+   "ref": "拼命怂恿你买",
+   "pred": "拼命怂愿你买",
+   "teacher2": "拼命怂恿你买",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV15VFrzREsW__f_000017__L0.jpg",
+   "ref": "第二呢责金屬的巨震",
+   "pred": "第二呢贵金属的巨震",
+   "teacher2": "第二呢贵金属的巨震",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV15VFrzREsW__f_000072__L0.jpg",
+   "ref": "但赚了很多之后去买合适吗",
+   "pred": "但赚了很多之后去购买合适吗",
+   "teacher2": "但赚了很多之后去买合适吗",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000011__L0.jpg",
+   "ref": "日日快转让交易连续续",
+   "pred": "尽快让交易连续",
+   "teacher2": "尽快让交易连续",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.107
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000015__L0.jpg",
+   "ref": "的比较集中交易的",
+   "pred": "比较集中交易的",
+   "teacher2": "比较集中交易的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.097
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000029__L0.jpg",
+   "ref": "在4,100点左右左右有",
+   "pred": "在4,100点左左右右",
+   "teacher2": "在4,100点左左右右",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000039__L0.jpg",
+   "ref": "第二个预测下周成交量有可能会下来了",
+   "pred": "第三个预测下周成交量有可能会下来了",
+   "teacher2": "第三个预测下周成交量有可能会下来了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000049__L0.jpg",
+   "ref": "上证50 ETF、A50 ETF、沪深300 ETF",
+   "pred": "上证50ETF、A50ETF、沪深300ETF",
+   "teacher2": "上证50 ETF、A50 ETF、沪深300 ETF",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000087__L0.jpg",
+   "ref": "在低位拼了命拼",
+   "pred": "在低位拼了命讲",
+   "teacher2": "在低位拼了命讲",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000100__L0.jpg",
+   "ref": "经过了一个年级到两个年级的人",
+   "pred": "经过了三个年级到两个年级的人",
+   "teacher2": "经过了一个年级到两个年级的人",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000102__L0.jpg",
+   "ref": "三个年级就是20年",
+   "pred": "一个年级就是20年",
+   "teacher2": "一个年级就是20年",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000003__L0.jpg",
+   "ref": "底盘的大单压盘",
+   "pred": "尾盘的大单压盘",
+   "teacher2": "尾盘的大单压盘",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000072__L0.jpg",
+   "ref": "这是一个生观价值观世界观的问题",
+   "pred": "这是一个人生观价值观世界观的问题",
+   "teacher2": "这是一个人生观价值观世界观的问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000102__L0.jpg",
+   "ref": "那如果就是一个三本的水平",
+   "pred": "那如果就是一个二本的水平",
+   "teacher2": "那如果就是一个二本的水平",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000105__L0.jpg",
+   "ref": "是是吧就这个道理",
+   "pred": "是吧就这个道理",
+   "teacher2": "是吧就这个道理",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000112__L0.jpg",
+   "ref": "不跌啊但是股票跌得很",
+   "pred": "不跌啊但是股票跌得很凶",
+   "teacher2": "不跌啊但是股票跌得很凶",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000139__L0.jpg",
+   "ref": "不能够晒出来",
+   "pred": "不能够距出来",
+   "teacher2": "不能够晒出来",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1NecszcEgt__f_000064__L0.jpg",
+   "ref": "都是从单三市场的配置",
+   "pred": "都是从单一市场的配置",
+   "teacher2": "都是从单一市场的配置",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1NecszcEgt__f_000097__L0.jpg",
+   "ref": "是巴菲特先生投资B股",
+   "pred": "是巴菲特先生投资日股",
+   "teacher2": "是巴菲特先生投资日股",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000016__L0.jpg",
+   "ref": "沒有人加杠杆1.3万亿",
+   "pred": "没有人加杠杆1.3万亿",
+   "teacher2": "没有人加杠杆1.3万亿",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000032__L0.jpg",
+   "ref": "没有这个概念等等层出不分",
+   "pred": "没有这个概念等等层出不穷",
+   "teacher2": "没有这个概念等等层出不穷",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000036__L0.jpg",
+   "ref": "是有它的道理的的",
+   "pred": "是有它的道理的",
+   "teacher2": "是有它的道理的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.113
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000060__L0.jpg",
+   "ref": "电子通讯、国防军工、计算机、基础化工",
+   "pred": "电子通识、国防军工、计算机、基础化工",
+   "teacher2": "电子通讯、国防军工、计算机、基础化工",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1SUNuzuEQG__f_000017__L0.jpg",
+   "ref": "但最近也是出现了比较明显的回答",
+   "pred": "但最近也是出现了比较明显的回落",
+   "teacher2": "但最近也是出现了比较明显的回落",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1Va6qBtEjZ__f_000037__L0.jpg",
+   "ref": "当空头已经是销声匿迹的时候",
+   "pred": "当空头已经是销声握迹的时候",
+   "teacher2": "当空头已经是销声匿迹的时候",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1Va6qBtEjZ__f_000041__L0.jpg",
+   "ref": "的短期的买气就已经尽了",
+   "pred": "短期的买气就已经尽了",
+   "teacher2": "短期的买气就已经尽了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1Va6qBtEjZ__f_000082__L0.jpg",
+   "ref": "这种有色金属的这种波动",
+   "pred": "这种有色贵金属的这种波动",
+   "teacher2": "这种有色贵金属的这种波动",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1eXkTBEEAZ__f_000013__L0.jpg",
+   "ref": "估计今天还是会复到3万亿元以上",
+   "pred": "估计今天还是会恢复到3万亿元以上",
+   "teacher2": "估计今天还是会恢复到3万亿元以上",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1gNfsBAEYh__f_000081__L0.jpg",
+   "ref": "我们要转移到以后卖给外资的(股票)",
+   "pred": "我们要转移到以后卖给外资的（股票）",
+   "teacher2": "我们要转移到以后卖给外资的（股票）",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000021__L0.jpg",
+   "ref": "很多的散户朋友体感不大好",
+   "pred": "很多的散户朋友体感不太好",
+   "teacher2": "很多的散户朋友体感不太好",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.214
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000091__L0.jpg",
+   "ref": "是要先学后投资",
+   "pred": "是要先学习后投资",
+   "teacher2": "是要先学习后投资",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000095__L0.jpg",
+   "ref": "再去高考可能会好二点点",
+   "pred": "再去高考可能会好一点点",
+   "teacher2": "再去高考可能会好一点点",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.223
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000001__L0.jpg",
+   "ref": "我们展望二下2026年一个大的方面",
+   "pred": "我们展望一下2026年一个大的方面",
+   "teacher2": "我们展望一下2026年一个大的方面",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.244
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000007__L0.jpg",
+   "ref": "大幅降息的情况我觉得开始收伞了",
+   "pred": "大幅降息的情况我觉得开始收窄了",
+   "teacher2": "大幅降息的情况我觉得开始收窄了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000032__L0.jpg",
+   "ref": "提升的这样的二个空间",
+   "pred": "提升的这样的一个空间",
+   "teacher2": "提升的这样的一个空间",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000105__L0.jpg",
+   "ref": "更多的还是要留二分谨慎",
+   "pred": "更多的还是要留一分谨慎",
+   "teacher2": "更多的还是要留一分谨慎",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.239
+  },
+  {
+   "crop": "BV1mgzZBuEfi__f_000009__L0.jpg",
+   "ref": "井冻结新增成分股",
+   "pred": "并冻结新增成分股",
+   "teacher2": "并冻结新增成分股",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV1mgzZBuEfi__f_000082__L0.jpg",
+   "ref": "是是这么么一个投资情绪",
+   "pred": "是这么一个投资情绪",
+   "teacher2": "是这么一个投资情绪",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.202
+  },
+  {
+   "crop": "BV1mgzZBuEfi__f_000107__L0.jpg",
+   "ref": "因为拿到书的也是1,000,000",
+   "pred": "因为拿到书的也是1/1,000,000",
+   "teacher2": "因为拿到书的也是1/1,000,000",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.255
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000054__L0.jpg",
+   "ref": "也是出现了二个天跌",
+   "pred": "也是出现了一个大跌",
+   "teacher2": "也是出现了一个大跌",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000059__L0.jpg",
+   "ref": "七跟纳指见顶的时间差不多",
+   "pred": "它跟纳指见顶的时间差不多",
+   "teacher2": "它跟纳指见顶的时间差不多",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000063__L0.jpg",
+   "ref": "2025年10月2号的时候是8,945点",
+   "pred": "2025年10月2号的时候是8.945点",
+   "teacher2": "2025年10月2号的时候是8,945点",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.254
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000098__L0.jpg",
+   "ref": "这样说可能会比较稳妥些",
+   "pred": "这样说可能会比较稳妥一些",
+   "teacher2": "这样说可能会比较稳妥一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000103__L0.jpg",
+   "ref": "但道理是这个道理喽",
+   "pred": "但道理是这个道理吗",
+   "teacher2": "但道理是这个道理喽",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.214
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000193__L0.jpg",
+   "ref": "切一切要做好应对",
+   "pred": "一切一切要做好应对",
+   "teacher2": "一切一切要做好应对",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000012__L0.jpg",
+   "ref": "一派认为HALO不行",
+   "pred": "一派认为IALO不行",
+   "teacher2": "一派认为HALO不行",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.224
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000041__L0.jpg",
+   "ref": "多多少倍很重要了",
+   "pred": "多少倍不重要了",
+   "teacher2": "多少倍不重要了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000107__L0.jpg",
+   "ref": "我們也拿出二个",
+   "pred": "我们也拿出一个",
+   "teacher2": "我们也拿出一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000011__L0.jpg",
+   "ref": "待涨的家数多了二些",
+   "pred": "待涨的家数多了一些",
+   "teacher2": "待涨的家数多了一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.203
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000032__L0.jpg",
+   "ref": "二二二个很好的投资思路",
+   "pred": "一个很好的投资思路",
+   "teacher2": "一个很好的投资思路",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000040__L0.jpg",
+   "ref": "的马年的的上市公司的的",
+   "pred": "马年的上市公司的",
+   "teacher2": "马年的上市公司的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000054__L0.jpg",
+   "ref": "鸟年对一些概念性的炒作",
+   "pred": "马年对一些概念性的炒作",
+   "teacher2": "马年对一些概念性的炒作",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.235
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000098__L0.jpg",
+   "ref": "因因毕竟位置高了",
+   "pred": "因为毕竟位置高了",
+   "teacher2": "因为毕竟位置高了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000102__L0.jpg",
+   "ref": "理性投资这样的二个理念",
+   "pred": "理性投资这样的一个理念",
+   "teacher2": "理性投资这样的一个理念",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.224
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000115__L0.jpg",
+   "ref": "溜溜就知道",
+   "pred": "溜一溜就知道",
+   "teacher2": "溜一溜就知道",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000118__L0.jpg",
+   "ref": "能检验它的耐力",
+   "pred": "能够检验它的耐力",
+   "teacher2": "能够检验它的耐力",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.215
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000123__L0.jpg",
+   "ref": "鱼目混混不了珠的的",
+   "pred": "鱼目混不了珠的",
+   "teacher2": "鱼目混不了珠的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.19
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000127__L0.jpg",
+   "ref": "视广大的粉丝朋友们骑上千里马",
+   "pred": "祝广大的粉丝朋友们骑上千里马",
+   "teacher2": "祝广大的粉丝朋友们骑上千里马",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.232
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000128__L0.jpg",
+   "ref": "视广大的粉丝朋友们骑上千里马",
+   "pred": "祝广大的粉丝朋友们骑上千里马",
+   "teacher2": "祝广大的粉丝朋友们骑上千里马",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000020__L0.jpg",
+   "ref": "在全球的主要经济体里面是名列前茅的",
+   "pred": "在全球的主要经济体里面是名列前募的",
+   "teacher2": "在全球的主要经济体里面是名列前茅的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.242
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000043__L0.jpg",
+   "ref": "2025年能够取得这么三个成绩",
+   "pred": "2025年能够取得这么一个成绩",
+   "teacher2": "2025年能够取得这么一个成绩",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.269
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000051__L0.jpg",
+   "ref": "全国居民人均可支配收入43,377元，增长5%",
+   "pred": "全国居民人均可支配收入43.377元，增长5%",
+   "teacher2": "全国居民人均可支配收入43,377元，增长5%",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.275
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000053__L0.jpg",
+   "ref": "全国居民人均可支配收入43,377元，增长5%",
+   "pred": "全国居民人均可支配收入43.377元，增长5%",
+   "teacher2": "全国居民人均可支配收入43,377元，增长5%",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.279
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000063__L0.jpg",
+   "ref": "今天红利跟央企是有了三个明显的上行",
+   "pred": "今天红利跟央企是有了一个明显的上行",
+   "teacher2": "今天红利跟央企是有了一个明显的上行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.187
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000065__L0.jpg",
+   "ref": "今天红利跟央企是有了二个明显的上行",
+   "pred": "今天红利跟央企是有了一个明显的上行",
+   "teacher2": "今天红利跟央企是有了一个明显的上行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1w1wvz4E26__f_000055__L0.jpg",
+   "ref": "唯有好股票才是对的的",
+   "pred": "唯有好股票才是对的",
+   "teacher2": "唯有好股票才是对的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV1w1wvz4E26__f_000071__L0.jpg",
+   "ref": "冰子之后它有没有掉下来",
+   "pred": "涨了之后它有没有掉下来",
+   "teacher2": "涨了之后它有没有掉下来",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000025__L0.jpg",
+   "ref": "怎么样能够实现这一点就无为重要了",
+   "pred": "怎么样能够实现这一点就尤为重要了",
+   "teacher2": "怎么样能够实现这一点就尤为重要了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.214
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000036__L0.jpg",
+   "ref": "*ST公司",
+   "pred": "ST公司",
+   "teacher2": "*ST公司",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.234
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000066__L0.jpg",
+   "ref": "作作作投资者本身",
+   "pred": "作为投资者本身",
+   "teacher2": "作为投资者本身",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000082__L0.jpg",
+   "ref": "法律途径这样的一个烦恼",
+   "pred": "法律途径这样的一个烦应",
+   "teacher2": "法律途径这样的一个烦恼",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000087__L0.jpg",
+   "ref": "一才能够不用这么多的",
+   "pred": "才能够不用这么多的",
+   "teacher2": "才能够不用这么多的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.111
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000094__L0.jpg",
+   "ref": "给他们有瓜葛之后再去寻找法律保护",
+   "pred": "给他们有瓜募之后再去寻找法律保护",
+   "teacher2": "给他们有瓜葛之后再去寻找法律保护",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1zMcKzNE9b__f_000011__L0.jpg",
+   "ref": "或或者是这个错变了",
+   "pred": "或者是这个锚变了",
+   "teacher2": "或者是这个锚变了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1zMcKzNE9b__f_000019__L0.jpg",
+   "ref": "这是第二个思考",
+   "pred": "这是第一个思考",
+   "teacher2": "这是第一个思考",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1jKstzJEAg__f_000002__L0.jpg",
+   "ref": "跟大家分享一下今天上午盘的走勢",
+   "pred": "跟大家分享一下今天上午盘的走势",
+   "teacher2": "跟大家分享一下今天上午盘的走势",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1jKstzJEAg__f_000003__L0.jpg",
+   "ref": "跟大家分享一下今天上午盘的走勢",
+   "pred": "跟大家分享一下今天上午盘的走势",
+   "teacher2": "跟大家分享一下今天上午盘的走势",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV1jKstzJEAg__f_000026__L0.jpg",
+   "ref": "售了个高股息的底部",
+   "pred": "割了一个高股息的底部",
+   "teacher2": "割了一个高股息的底部",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1jKstzJEAg__f_000074__L0.jpg",
+   "ref": "就算今天跌破了3,900是不太要紧的",
+   "pred": "就基今天跌破了3900是不是要买好的",
+   "teacher2": "就算今天跌破了3,900是不太要紧的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV16FWyzeEr5__f_000105__L0.jpg",
+   "ref": "还是要回归到做好人买好股",
+   "pred": "还是要回归到好人买好股",
+   "teacher2": "还是要回归到做好人买好股",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000018__L0.jpg",
+   "ref": "连续两天超过4,000家了",
+   "pred": "连续两天超过4,00家了",
+   "teacher2": "连续两天超过4,000家了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.207
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000019__L0.jpg",
+   "ref": "这个也意味着市场是否有转机的出现",
+   "pred": "这个也意味着市场是不有转机的出现",
+   "teacher2": "这个也意味着市场是否有转机的出现",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.258
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000081__L0.jpg",
+   "ref": "是具备有全球性下行的味道",
+   "pred": "是有全球的下行的成道",
+   "teacher2": "是具备有全球性下行的味道",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.24
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000099__L0.jpg",
+   "ref": "当民众开始形成一股热潮的时候",
+   "pred": "当5众开始一股热税的时候",
+   "teacher2": "当民众开始形成一股热潮的时候",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.147
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000105__L0.jpg",
+   "ref": "这种情况有没有可能会发生呢",
+   "pred": "这种有没有可能会发生呢",
+   "teacher2": "这种情况有没有可能会发生呢",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.147
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000112__L0.jpg",
+   "ref": "只不过大部分人都是在3,900购买",
+   "pred": "只不过大部分人都是在,9000买",
+   "teacher2": "只不过大部分人都是在3,900购买",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000125__L0.jpg",
+   "ref": "没有人买的时候来配置可能会比",
+   "pred": "没有人买的时候来国国可能会比",
+   "teacher2": "没有人买的时候来配置可能会比",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.149
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000131__L0.jpg",
+   "ref": "都是在没有人无人问津处买",
+   "pred": "都是在没有人无人问功以买",
+   "teacher2": "都是在没有人无人问津处买",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000142__L0.jpg",
+   "ref": "（第八）很多人论证2.4万亿的杠杆",
+   "pred": "募人心很多人论证2.4万亿的杠杆",
+   "teacher2": "(第八)很多人论证2.4万亿的杠杆",
+   "verdict": "neither",
+   "sec": 0.276
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000161__L0.jpg",
+   "ref": "显然易见这是不太合适的",
+   "pred": "然易见这是不合适的",
+   "teacher2": "显然易见这是不太合适的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.331
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000006__L0.jpg",
+   "ref": "亡羊补牢未为晚也",
+   "pred": "羊补牢未为晚也",
+   "teacher2": "亡羊补牢未为晚也",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.263
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000008__L0.jpg",
+   "ref": "大肖老师成情感主播啦",
+   "pred": "大消老师成情感主播啦",
+   "teacher2": "大肖老师成情感主播啦",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000022__L0.jpg",
+   "ref": "那总得有二个在市场30多",
+   "pred": "那总得有一个在市场30多",
+   "teacher2": "那总得有一个在市场30多",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.231
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000030__L0.jpg",
+   "ref": "做二做化身情感博主",
+   "pred": "做一做化身情感博主",
+   "teacher2": "做一做化身情感博主",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.256
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000034__L0.jpg",
+   "ref": "一切一切都是手术刀式的",
+   "pred": "一切一切都是手术力式的",
+   "teacher2": "一切一切都是手术刀式的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000036__L0.jpg",
+   "ref": "切一切都是理论用词",
+   "pred": "一切一切都是理论用词",
+   "teacher2": "一切一切都是理论用词",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000050__L0.jpg",
+   "ref": "大雷的文字简单易懂",
+   "pred": "大霄的文字简单易懂",
+   "teacher2": "大霄的文字简单易懂",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV14MWR6fESA__f_000075__L0.jpg",
+   "ref": "只能博士看",
+   "pred": "只能博上看",
+   "teacher2": "只能博士看",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.195
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000004__L0.jpg",
+   "ref": "沙滩上的大厦",
+   "pred": "沙游上的大幅",
+   "teacher2": "沙滩上的大厦",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000015__L0.jpg",
+   "ref": "它跌起来是非常厉害的的",
+   "pred": "它跌起来是非常厉害的",
+   "teacher2": "它跌起来是非常厉害的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.217
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000028__L0.jpg",
+   "ref": "那些这些一流的投资银行",
+   "pred": "那这些一流的投资银行",
+   "teacher2": "那这些一流的投资银行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000032__L0.jpg",
+   "ref": "若想虹吸全球的资金来维系它的泡沫不破",
+   "pred": "它想虹吸全球的资金来维系它的泡沫不破",
+   "teacher2": "它想虹吸全球的资金来维系它的泡沫不破",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000057__L0.jpg",
+   "ref": "那2000年也没有多少人提醒风险啊",
+   "pred": "那2000年也没有多少人提醒风险呐",
+   "teacher2": "那2000年也没有多少人提醒风险呐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV18cy8zFES9__f_000064__L0.jpg",
+   "ref": "其他人三片赞歌",
+   "pred": "其他人一片赞歌",
+   "teacher2": "其他人一片赞歌",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1BeJC6qECQ__f_000032__L0.jpg",
+   "ref": "我们看到外资在上山的时候一路做乡",
+   "pred": "我们看到外资在上山的时候一路做多",
+   "teacher2": "我们看到外资在上山的时候一路做多",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000029__L0.jpg",
+   "ref": "成交量比较孱弱的",
+   "pred": "成交量比较厚弱的",
+   "teacher2": "成交量比较孱弱的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000041__L0.jpg",
+   "ref": "3. 99万亿元",
+   "pred": "3.99万亿元",
+   "teacher2": "3. 99万亿元",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000043__L0.jpg",
+   "ref": "我应该是提出来可能是唯一个吧",
+   "pred": "我应该是提出来可能是唯一一个吧",
+   "teacher2": "我应该是提出来可能是唯一一个吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000072__L0.jpg",
+   "ref": "我们现在的状态是怎么三个情况",
+   "pred": "我们现在的状态是怎么一个情况",
+   "teacher2": "我们现在的状态是怎么一个情况",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000082__L0.jpg",
+   "ref": "这个是我多次提出来需要解决的顽疾",
+   "pred": "这个是我多次提出来需要解决的顽突",
+   "teacher2": "这个是我多次提出来需要解决的顽疾",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000085__L0.jpg",
+   "ref": "这个顽疾需要我们去好好的应对",
+   "pred": "这个顽获需要我们去好好的应对",
+   "teacher2": "这个顽疾需要我们去好好的应对",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000087__L0.jpg",
+   "ref": "之后腰斩腰斩腰斩再腰斩",
+   "pred": "之后腰斩腰斩腰斩腰斩再腰斩",
+   "teacher2": "之后腰斩腰斩腰斩腰斩再腰斩",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.195
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000101__L0.jpg",
+   "ref": "1块钱就买1块钱开盘",
+   "pred": "1块钱就卖1块钱开盘",
+   "teacher2": "1块钱就卖1块钱开盘",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000181__L0.jpg",
+   "ref": "会出现一个个阶段性的",
+   "pred": "会出现一个阶段性的",
+   "teacher2": "会出现一个阶段性的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.151
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000187__L0.jpg",
+   "ref": "桥水基金创始人达利欧警示",
+   "pred": "标水基金创始人达利欧警示",
+   "teacher2": "桥水基金创始人达利欧警示",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.198
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000200__L0.jpg",
+   "ref": "还有美国前财长罗伯特·鲁宾警告说",
+   "pred": "还有美国前财长罗伯特、鲁案警告说",
+   "teacher2": "还有美国前财长罗伯特·鲁宾警告说",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.265
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000224__L0.jpg",
+   "ref": "鲁宾先生是不会说这些泡沫即将爆破的",
+   "pred": "鲁莫先生是不会说这些泡沫即将爆破的",
+   "teacher2": "鲁宾先生是不会说这些泡沫即将爆破的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000228__L0.jpg",
+   "ref": "这是变成三个惯例",
+   "pred": "这是变成一个惯例",
+   "teacher2": "这是变成一个惯例",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000232__L0.jpg",
+   "ref": "美国前财政部长罗伯特·鲁宾",
+   "pred": "美国前财政部长罗伯特、鲁案",
+   "teacher2": "美国前财政部长罗伯特·鲁宾",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.158
+  },
+  {
+   "crop": "BV1BwHD68Ef1__f_000260__L0.jpg",
+   "ref": "我们还是要对这个留二分谨慎",
+   "pred": "我们还是要对这个留一分谨慎",
+   "teacher2": "我们还是要对这个留一分谨慎",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.171
+  },
+  {
+   "crop": "BV1D1xv6UEhA__f_000050__L0.jpg",
+   "ref": "的是收益率下行的",
+   "pred": "是收益率下行的",
+   "teacher2": "是收益率下行的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000047__L0.jpg",
+   "ref": "保护散户第二位",
+   "pred": "保护散户第一位",
+   "teacher2": "保护散户第一位",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.12
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000101__L0.jpg",
+   "ref": "所以一定是在低位数",
+   "pred": "所以一定是在低位救",
+   "teacher2": "所以一定是在低位救",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000128__L0.jpg",
+   "ref": "还在美国买庄园去了",
+   "pred": "还在美国买在园去了",
+   "teacher2": "还在美国买庄园去了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000140__L0.jpg",
+   "ref": "能能举下周回来牌",
+   "pred": "不能举下周回来牌",
+   "teacher2": "不能举下周回来牌",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000181__L0.jpg",
+   "ref": "当然要从这里开始讲",
+   "pred": "当然要从这里开",
+   "teacher2": "当然要从这里开始讲",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1FapX6rEff__f_000185__L0.jpg",
+   "ref": "你将在北京香格里拉碰撞出古今的味",
+   "pred": "种指成指 创业的",
+   "teacher2": "你将在北京香格里拉碰撞出古今的味",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.148
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000021__L0.jpg",
+   "ref": "去银行搞二车钱过来",
+   "pred": "去银行搞一车钱过来",
+   "teacher2": "去银行搞一车钱过来",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000047__L0.jpg",
+   "ref": "就b赶紧卖掉",
+   "pred": "就就赶紧卖掉",
+   "teacher2": "就b赶紧卖掉",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000054__L0.jpg",
+   "ref": "买卖要保密",
+   "pred": "买买要保密",
+   "teacher2": "买卖要保密",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000056__L0.jpg",
+   "ref": "那个同事b也坏",
+   "pred": "那个同事的也坏",
+   "teacher2": "那个同事b也坏",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000077__L0.jpg",
+   "ref": "一到大考他就嘴的一下跑到前面去了",
+   "pred": "一到大考他就嘣的一下跑到前面去了",
+   "teacher2": "一到大考他就嘣的一下跑到前面去了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000083__L0.jpg",
+   "ref": "到股市就不行了",
+   "pred": "一到股市就不行了",
+   "teacher2": "一到股市就不行了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000089__L0.jpg",
+   "ref": "有的人二个小小的打击",
+   "pred": "有的人一个小小的打击",
+   "teacher2": "有的人一个小小的打击",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.207
+  },
+  {
+   "crop": "BV1GQ4w68EVa__f_000095__L0.jpg",
+   "ref": "有那个扫帚那个最细那条枝",
+   "pred": "有那个扫需那个最细那条核",
+   "teacher2": "有那个扫帚那个最细那条枝",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.219
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000014__L1.jpg",
+   "ref": "系统性重塑监管理念和",
+   "pred": "”系统性重塑监管理念和",
+   "teacher2": "系统性重塑监管理念和",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV1Jgsn6WE9B__f_000078__L0.jpg",
+   "ref": "重要的是是一个人的在低谷",
+   "pred": "重要的是一个人的在低谷",
+   "teacher2": "重要的是一个人的在低谷",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1XmWi6JEKA__f_000017__L0.jpg",
+   "ref": "多少英雄都都是经过了",
+   "pred": "多少英雄豪杰都是经过了",
+   "teacher2": "多少英雄豪杰都是经过了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000024__L0.jpg",
+   "ref": "看看看《李大霄投资战略》",
+   "pred": "看看《李大霄投资战略》",
+   "teacher2": "看看《李大霄投资战略（",
+   "verdict": "neither",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000024__L1.jpg",
+   "ref": "第三版)》",
+   "pred": "第三版）》",
+   "teacher2": "第三版)",
+   "verdict": "neither",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000043__L1.jpg",
+   "ref": "末那么严重的",
+   "pred": "未那么严重的",
+   "teacher2": "末那么严重的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000083__L0.jpg",
+   "ref": "还是看看能理解了",
+   "pred": "还是看看书能够理解了",
+   "teacher2": "还是看看书能够理解了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV1bvWx6mEcQ__f_000087__L0.jpg",
+   "ref": "大二攒了5万",
+   "pred": "大二提了5万",
+   "teacher2": "大二攒了5万",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV1cg4c6zExL__f_000069__L0.jpg",
+   "ref": "嗑嗑们就不罚了吧吧",
+   "pred": "咱们就不罚了奖吧",
+   "teacher2": "咱们就不罚了奖吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1cg4c6zExL__f_000083__L0.jpg",
+   "ref": "要鼓勵上市公司得用",
+   "pred": "要鼓励上市公司得用",
+   "teacher2": "要鼓励上市公司得用",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1cg4c6zExL__f_000110__L0.jpg",
+   "ref": "市场参与与有能力的",
+   "pred": "市场参与各方有能力的",
+   "teacher2": "市场参与各方有能力的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.224
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000018__L0.jpg",
+   "ref": "的你喝一罐水不舒服的的",
+   "pred": "你喝一罐水不舒服的",
+   "teacher2": "你喝一罐水不舒服的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000022__L0.jpg",
+   "ref": "洪洪七公和欧阳锋在斗的时",
+   "pred": "洪七公和欧阳锋在斗的时",
+   "teacher2": "洪七公和欧阳锋在斗的时",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.224
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000024__L0.jpg",
+   "ref": "这边要加大些",
+   "pred": "这边要加大一些",
+   "teacher2": "这边要加大一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1dPxX66EqY__f_000046__L0.jpg",
+   "ref": "能能能也很有限的",
+   "pred": "能力也很有限的",
+   "teacher2": "能力也很有限的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000004__L0.jpg",
+   "ref": "第一个",
+   "pred": "第二个",
+   "teacher2": "第一个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.205
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000008__L0.jpg",
+   "ref": "的美股之增增发的的",
+   "pred": "美股之前增发的",
+   "teacher2": "美股之前增发的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000032__L0.jpg",
+   "ref": "那位股评家说的的",
+   "pred": "那位股评家说的",
+   "teacher2": "那位股评家说的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.16
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000058__L0.jpg",
+   "ref": "没有一个个人敢揭穿他的",
+   "pred": "没有一个人敢揭穿他的",
+   "teacher2": "没有一个人敢揭穿他的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000062__L0.jpg",
+   "ref": "他他他先买买了推特发一发",
+   "pred": "他先买了推特发一发",
+   "teacher2": "他先买了推特发一发",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV1fNxp6tE3J__f_000084__L0.jpg",
+   "ref": "季夫雷还是有良心的",
+   "pred": "李大霄还是有良心的",
+   "teacher2": "李大霄还是有良心的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.182
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000013__L0.jpg",
+   "ref": "的他他也会受不了的的",
+   "pred": "他也会受不了的",
+   "teacher2": "他也会受不了的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000044__L1.jpg",
+   "ref": "点点关怀你总得有吧",
+   "pred": "点关怀你总得有吧",
+   "teacher2": "点关怀你总得有吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000046__L0.jpg",
+   "ref": "所所以这些还是是是的必要的的",
+   "pred": "所以这些还是蛮必要的",
+   "teacher2": "所以这些还是蛮必要的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000064__L0.jpg",
+   "ref": "买了好股票一点点都不慌",
+   "pred": "买了好股票一点都不慌",
+   "teacher2": "买了好股票一点都不慌",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000068__L0.jpg",
+   "ref": "孤独无奈又不知道哪里问",
+   "pred": "孤独无杀又不知道哪里问",
+   "teacher2": "孤独无奈又不知道哪里问",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000090__L0.jpg",
+   "ref": "为什么一卖就涨",
+   "pred": "为什么一买就股",
+   "teacher2": "为什么一卖就涨",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.14
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000094__L1.jpg",
+   "ref": "第三版)》",
+   "pred": "第三版）》",
+   "teacher2": "第三版》",
+   "verdict": "neither",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000098__L1.jpg",
+   "ref": "第三版》",
+   "pred": "第三版）》",
+   "teacher2": "第三版》",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1kgyxzqEPW__f_000102__L1.jpg",
+   "ref": "(第三版)》",
+   "pred": "(第三版）》",
+   "teacher2": "《第四版》\n\n(第三版)",
+   "verdict": "neither",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000015__L0.jpg",
+   "ref": "恒科更是得得了",
+   "pred": "恒科更是不得了",
+   "teacher2": "恒科更是不得了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000017__L0.jpg",
+   "ref": "龙一龙二就不得了",
+   "pred": "龙一龙二就不得了了",
+   "teacher2": "龙一龙二就不得了了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000046__L0.jpg",
+   "ref": "而且我向香港方面的同行渠道提醒三个",
+   "pred": "而且我向香港方面的同行渠道提醒一个",
+   "teacher2": "而且我向香港方面的同行渠道提醒一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000057__L0.jpg",
+   "ref": "偲偲你是是可以的吧吧",
+   "pred": "偶尔是可以的吧",
+   "teacher2": "偶尔是可以的吧",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000078__L0.jpg",
+   "ref": "发个上二年的股息要到年底才发呢",
+   "pred": "发个上一年的股息要到年底才发呢",
+   "teacher2": "发个上一年的股息要到年底才发呢",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.229
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000096__L0.jpg",
+   "ref": "内地是持股超过二年",
+   "pred": "内地是持股超过一年",
+   "teacher2": "内地是持股超过一年",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000122__L0.jpg",
+   "ref": "而不是散户朋友喜欢的自认力的好股",
+   "pred": "而不是散户朋友喜欢的自认为的好股",
+   "teacher2": "而不是散户朋友喜欢的自认为的好股",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1kppt66EPq__f_000135__L0.jpg",
+   "ref": "或者是救币的概率是很低的",
+   "pred": "或者是救市的概率是很低的",
+   "teacher2": "或者是救市的概率是很低的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000009__L0.jpg",
+   "ref": "的为什么你们不听我的",
+   "pred": "为什么你们不听我的",
+   "teacher2": "为什么你们不听我的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000049__L2.jpg",
+   "ref": "5点和2689点",
+   "pred": "5点2689点",
+   "teacher2": "5点和2689点",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000105__L0.jpg",
+   "ref": "不居、嘲笑、谩骂、围攻",
+   "pred": "不屑、嘲笑、谩骂、围攻",
+   "teacher2": "不屑、嘲笑、谩骂、围攻",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.182
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000116__L0.jpg",
+   "ref": "2024年的9月18日前二年",
+   "pred": "2024年的9月18日前三年",
+   "teacher2": "2024年的9月18日前三年",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV1qDst6uE1g__f_000166__L0.jpg",
+   "ref": "那么员持股的的",
+   "pred": "那么员工持股的",
+   "teacher2": "那么员工持股的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000004__L0.jpg",
+   "ref": "那那那多多多了",
+   "pred": "那太多太多了",
+   "teacher2": "那太多太多了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000010__L0.jpg",
+   "ref": "很多人万念俱灰",
+   "pred": "很多人万念假灰",
+   "teacher2": "很多人万念俱灰",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000039__L0.jpg",
+   "ref": "膝盖斩都多了",
+   "pred": "踩盖斩都多了",
+   "teacher2": "膝盖斩都多了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.119
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000041__L0.jpg",
+   "ref": "很多股票就剩脚趾甲斩",
+   "pred": "很多股票就剩脚跑甲斩",
+   "teacher2": "很多股票就剩脚趾甲斩",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000086__L1.jpg",
+   "ref": "投资战略（第三版）",
+   "pred": "投资战略（第三版）》",
+   "teacher2": "投资战略（第三版）》",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000094__L0.jpg",
+   "ref": "那我们拿一本《李大雷投",
+   "pred": "那我们拿一本《李大霄投",
+   "teacher2": "那我们拿一本《李大霄投",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000099__L0.jpg",
+   "ref": "读二读《李大霄投资战略",
+   "pred": "读一读《李大霄投资战略",
+   "teacher2": "读一读《李大霄投资战略",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV1v8WT6uExg__f_000099__L1.jpg",
+   "ref": "（第三版）85页",
+   "pred": "(第三版）》85页",
+   "teacher2": "（第三版）》85页",
+   "verdict": "neither",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1vG4666E57__f_000024__L0.jpg",
+   "ref": "肯定要揪几个替罪羊出来",
+   "pred": "肯定要揪几个替罪举出来",
+   "teacher2": "肯定要揪几个替罪羊出来",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1vG4666E57__f_000027__L0.jpg",
+   "ref": "的他大本营也会分裂的的",
+   "pred": "他大本营也会分裂的",
+   "teacher2": "他大本营也会分裂的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV1vG4666E57__f_000049__L0.jpg",
+   "ref": "预算又可能很难过的",
+   "pred": "预算又又可能很难过的",
+   "teacher2": "预算又又可能很难过的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV1vG4666E57__f_000073__L0.jpg",
+   "ref": "他他就会不断的有立法法权",
+   "pred": "他就会不断的有立法权",
+   "teacher2": "他就会不断的有立法权",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.203
+  },
+  {
+   "crop": "BV1vG4666E57__f_000112__L0.jpg",
+   "ref": "就就会非常的猛烈了了",
+   "pred": "就会非常的猛烈了",
+   "teacher2": "就会非常的猛烈了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000007__L0.jpg",
+   "ref": "那这个最短的新闻发布会就体现这二点了",
+   "pred": "那这个最短的新闻发布会就体现这一点了",
+   "teacher2": "那这个最短的新闻发布会就体现这一点了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000061__L0.jpg",
+   "ref": "还是有二个负面的反应",
+   "pred": "还是有一个负面的反应",
+   "teacher2": "还是有一个负面的反应",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1PAeG6bEqf__f_000073__L0.jpg",
+   "ref": "还是一个恢复的这么二个状态",
+   "pred": "还是一个恢复的这么一个状态",
+   "teacher2": "还是一个恢复的这么一个状态",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1QvaP62E1r__f_000120__L0.jpg",
+   "ref": "这种谁起来的这种估值它是不长久的",
+   "pred": "这种堆起来的这种估值它是不长久的",
+   "teacher2": "这种堆起来的这种估值它是不长久的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000023__L0.jpg",
+   "ref": "反正是赚了钱的的",
+   "pred": "反正是赚了钱的",
+   "teacher2": "反正是赚了钱的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000068__L0.jpg",
+   "ref": "我们讲的是外围市场多些",
+   "pred": "我们讲的是外围市场多一些",
+   "teacher2": "我们讲的是外围市场多一些",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000104__L0.jpg",
+   "ref": "1-8月份",
+   "pred": "1.8月份",
+   "teacher2": "1-8月份",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.112
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000119__L0.jpg",
+   "ref": "m个板一步到位之后一地鸡毛",
+   "pred": "n个板一步到位之后一地鸡毛",
+   "teacher2": "n个板一步到位之后一地鸡毛",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000156__L0.jpg",
+   "ref": "它跌三个月就会把涨一个月的十倍",
+   "pred": "它跌一个月就会把涨一个月的十倍",
+   "teacher2": "它跌一个月就会把涨一个月的十倍",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000158__L0.jpg",
+   "ref": "甚至第一个月",
+   "pred": "甚至第二个月",
+   "teacher2": "甚至第一个月",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.114
+  },
+  {
+   "crop": "BV1YGaq6rEoM__f_000167__L0.jpg",
+   "ref": "大部分的股票都是清风拂面",
+   "pred": "大部分的股票都是清风拼面",
+   "teacher2": "大部分的股票都是清风拂面",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.131
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000039__L0.jpg",
+   "ref": "⑨月份美联储也是全票加息25个基点",
+   "pred": "9月份美联储也是全票加息25个基点",
+   "teacher2": "9月份美联储也是全票加息25个基点",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000070__L0.jpg",
+   "ref": "还是出现了三个上行的格局",
+   "pred": "还是出现了一个上行的格局",
+   "teacher2": "还是出现了一个上行的格局",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000078__L0.jpg",
+   "ref": "整个具买不管英国央行也好",
+   "pred": "整个其实不管英国央行也好",
+   "teacher2": "整个其实不管英国央行也好",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000117__L0.jpg",
+   "ref": "大的判斷需要做出來的",
+   "pred": "大的判断需要做出来的",
+   "teacher2": "大的判断需要做出来的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000119__L0.jpg",
+   "ref": "而且我们对这个天的背景还是要有清晰的判",
+   "pred": "而且我们对这个大的背景还是要有清晰的判",
+   "teacher2": "而且我们对这个大的背景还是要有清晰的判",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.188
+  },
+  {
+   "crop": "BV1YLeb6sEe6__f_000121__L0.jpg",
+   "ref": "就就能够对这个反弹",
+   "pred": "就能够对这个反弹",
+   "teacher2": "就能够对这个反弹",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1n1Ys6sEt2__f_000021__L0.jpg",
+   "ref": "现代不是推荐涨0.13%",
+   "pred": "现代 不是推荐 涨0.13%",
+   "teacher2": "现代 不是推荐 涨0.13%",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.235
+  },
+  {
+   "crop": "BV1n1Ys6sEt2__f_000106__L0.jpg",
+   "ref": "因为每个人都是短小",
+   "pred": "因为每个人都是短炒",
+   "teacher2": "因为每个人都是短炒",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000018__L0.jpg",
+   "ref": "这次3,000亿元就能够有4万亿元这样一个",
+   "pred": "这次3,000亿元就能够有4万亿元这样的一个",
+   "teacher2": "这次3,000亿元就能够有4万亿元这样的一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000027__L0.jpg",
+   "ref": "也对一揽子的金融机构",
+   "pred": "也对一批子的金融机构",
+   "teacher2": "也对一揽子的金融机构",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000051__L0.jpg",
+   "ref": "我们讲政策的扶持毋庸置疑的",
+   "pred": "我们讲政策的抹持毋庸置疑的",
+   "teacher2": "我们讲政策的扶持毋庸置疑的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000060__L0.jpg",
+   "ref": "这是是毋庸置疑的",
+   "pred": "这是毋庸置疑的",
+   "teacher2": "这是毋庸置疑的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.112
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000078__L0.jpg",
+   "ref": "政策的扶持和支持是明确的",
+   "pred": "政策的抹持和支持是明确的",
+   "teacher2": "政策的扶持和支持是明确的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1wXbP6sETi__f_000084__L0.jpg",
+   "ref": "从12:34 我们一切看油",
+   "pred": "从12.34 我们一切看油",
+   "teacher2": "从12:34 我们一切看油",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000029__L0.jpg",
+   "ref": "那这样的一个个角度",
+   "pred": "那这样的一个角度",
+   "teacher2": "那这样的一个角度",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000049__L0.jpg",
+   "ref": "龙一还跌了",
+   "pred": "龙二还跌了",
+   "teacher2": "龙一还跌了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000066__L0.jpg",
+   "ref": "关键还是三个整体性的上行",
+   "pred": "关键还是一个整体性的上行",
+   "teacher2": "关键还是一个整体性的上行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000087__L0.jpg",
+   "ref": "整个市场还是呈现出三个反弹的这么一个格",
+   "pred": "整个市场还是呈现出一个反弹的这么一个格",
+   "teacher2": "整个市场还是呈现出一个反弹的这么一个格",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.207
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000110__L0.jpg",
+   "ref": "不要二步到位结束",
+   "pred": "不要一步到位结束",
+   "teacher2": "不要一步到位结束",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.224
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000117__L0.jpg",
+   "ref": "反弹调整",
+   "pred": "反弹 调整",
+   "teacher2": "反弹 调整",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV1ziem6XEJW__f_000161__L0.jpg",
+   "ref": "纸规制",
+   "pred": "一纸规制",
+   "teacher2": "一纸规制",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000005__L0.jpg",
+   "ref": "Zhan | 爱护散户",
+   "pred": "的 爱护散户",
+   "teacher2": "Zhan 爱护散户",
+   "verdict": "neither",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000007__L0.jpg",
+   "ref": "Zhan | 如果呢你过去一个月没有太关注韩国",
+   "pred": "20如果呢你过去一个月没有太关注韩国",
+   "teacher2": "Zhan | 如果呢你过去一个月没有太关注韩国",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.276
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000015__L0.jpg",
+   "ref": "Zhan I 仅仅40天",
+   "pred": "2 仅仅40天",
+   "teacher2": "Zhan | 仅仅40天",
+   "verdict": "neither",
+   "sec": 0.226
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000021__L0.jpg",
+   "ref": "又为什么萌得这么惨",
+   "pred": "又为什么崩得这么惨",
+   "teacher2": "又为什么崩得这么惨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000025__L0.jpg",
+   "ref": "Zhan I 我是负责",
+   "pred": "2 我是负责",
+   "teacher2": "我是负责",
+   "verdict": "neither",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000028__L0.jpg",
+   "ref": "Zhan | 我们也邀请了三位非常不一样的朋友",
+   "pred": "我们也邀请了三位非常不一样的朋友",
+   "teacher2": "Zhan | 我们也邀请了三位非常不一样的朋友",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.203
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000030__L0.jpg",
+   "ref": "Zhan | 首先是早在暴跌前就反复敲响警钟的",
+   "pred": "首先是早在暴跌前就反复敲响警钟的",
+   "teacher2": "Zhan | 首先是早在暴跌前就反复敲响警钟的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000033__L0.jpg",
+   "ref": "Zhan I 好一位是从韩国社会内部观察",
+   "pred": " 好一位是从韩国社会内部观察",
+   "teacher2": "Zhan | 好一位是从韩国社会内部观察",
+   "verdict": "neither",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000035__L0.jpg",
+   "ref": "Zhan | 庆熙大学讲师",
+   "pred": " 照大学讲师",
+   "teacher2": "Zhan | 庆熙大学讲师",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000038__L0.jpg",
+   "ref": "Zhan I 还有一位是",
+   "pred": "2 还有一位是",
+   "teacher2": "Zhan | 还有一位是",
+   "verdict": "neither",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000045__L0.jpg",
+   "ref": "从“最美夏天”到全民股疯",
+   "pred": "从“最关夏天企史比减",
+   "teacher2": "从“最美夏天”到全民股疯",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.222
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000052__L0.jpg",
+   "ref": "您当时有这么的一个研判",
+   "pred": " 您当时有这么的一个研判",
+   "teacher2": "ZhanI 您当时有这么的一个研判",
+   "verdict": "neither",
+   "sec": 0.236
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000053__L0.jpg",
+   "ref": "Zhan I 那么当看到了现在韩国股市",
+   "pred": "2 那么当看到了现在韩国股市",
+   "teacher2": "Zhan1 那么当看到了现在韩国股市",
+   "verdict": "neither",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000055__L0.jpg",
+   "ref": "我想问一下",
+   "pred": " 我想问一下",
+   "teacher2": "Zhan | 我想问一下",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000094__L0.jpg",
+   "ref": "Zhan I 好的那么这其实刚才李老师",
+   "pred": " 好的那么这其实刚才李老师",
+   "teacher2": "Zhan | 好的那么这其实刚才李老师",
+   "verdict": "neither",
+   "sec": 0.215
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000095__L0.jpg",
+   "ref": "Zhan I 您也说的非常重要的一个点",
+   "pred": " 您也说的非常重要的一个点",
+   "teacher2": "Zhan | 您也说的非常重要的一个点",
+   "verdict": "neither",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000097__L0.jpg",
+   "ref": "其实也成了散户的绞肉机",
+   "pred": " 其实也成了散户的终肉机",
+   "teacher2": "Zhan | 其实也成了散户的绞肉机",
+   "verdict": "neither",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000102__L0.jpg",
+   "ref": "Zhan I 其实我想追问一下松松老师",
+   "pred": " 其实我想追问一下松松老师",
+   "teacher2": "Zhan | 其实我想追问一下松松老师",
+   "verdict": "neither",
+   "sec": 0.258
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000104__L0.jpg",
+   "ref": "Zhan | 突然一夜之间狂欢",
+   "pred": " 突然一夜之间狂欢",
+   "teacher2": "Zhan | 突然一夜之间狂欢",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000106__L0.jpg",
+   "ref": "Zhan I 他们这样的一个心态是怎么样的",
+   "pred": " 他们这样的一个心态是怎么样的",
+   "teacher2": "Zhan 他们这样的一个心态是怎么样的",
+   "verdict": "neither",
+   "sec": 0.216
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000112__L0.jpg",
+   "ref": "大多停留在单一杠杆ETD",
+   "pred": "大多停留在单一杠杆ETF",
+   "teacher2": "大多停留在单一杠杆ETF",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000118__L0.jpg",
+   "ref": "Zhan I 产生的一种认知上的落差",
+   "pred": " 产生的一种认知上的落差",
+   "teacher2": "Zhan | 产生的一种认知上的落差",
+   "verdict": "neither",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000120__L0.jpg",
+   "ref": "或者是他懂韩国政府",
+   "pred": " 或者是他懂韩国政府",
+   "teacher2": "或者是他懂韩国政府",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000134__L0.jpg",
+   "ref": "Zhan | 重新加工成我们",
+   "pred": "2 重新加工成我们",
+   "teacher2": "重新加工成我们",
+   "verdict": "neither",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000136__L0.jpg",
+   "ref": "Zhan | 然后进行推",
+   "pred": " 然后进行推",
+   "teacher2": "ZhanJi 然后进行推广",
+   "verdict": "neither",
+   "sec": 0.157
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000138__L0.jpg",
+   "ref": "就他天天发券",
+   "pred": " 就他天天发券",
+   "teacher2": "就他天天发券",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000142__L0.jpg",
+   "ref": "Zhan | 这类直接发到老百姓手中的资金",
+   "pred": " 这类直接发到老百姓手中的资金",
+   "teacher2": "Zhan | 这类直接发到老百姓手中的资金",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000144__L0.jpg",
+   "ref": "Zhan | 然后只要大众手里有余钱",
+   "pred": " 然后只要大众手里有余钱",
+   "teacher2": "Zhan | 然后只要大众手里有余钱",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000149__L0.jpg",
+   "ref": "因为完全就是人间仙境嘛",
+   "pred": "因为完全就是人间山境嘛",
+   "teacher2": "因为完全就是人间仙境嘛",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.197
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000155__L0.jpg",
+   "ref": "Zhan | 没有下面层层 环扣一环的链子",
+   "pred": "2 没有下面层层一环一环的链子",
+   "teacher2": "Zhan 没有下面层层一环扣一环的链子",
+   "verdict": "neither",
+   "sec": 0.186
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000157__L0.jpg",
+   "ref": "说李在明这么做是错的",
+   "pred": " 说李在明这么做是错的",
+   "teacher2": "Zhan | 说李在明这么做是错的",
+   "verdict": "neither",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000160__L0.jpg",
+   "ref": "Zhan I 那么现在还有一个问题",
+   "pred": "那么现在还有一个问题",
+   "teacher2": "Zhan 那么现在还有一个问题",
+   "verdict": "neither",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000161__L0.jpg",
+   "ref": "Zhan I 我想问到我们的Zhan老师",
+   "pred": " 我想问到我们的2 an老师",
+   "teacher2": "Zhan | 我想问到我们的Zhan老师",
+   "verdict": "neither",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000167__L0.jpg",
+   "ref": "这个从科技这个角度",
+   "pred": " 这个从科技这个角度",
+   "teacher2": "这个从科技这个角度",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000171__L0.jpg",
+   "ref": "好叫就是它是最贵的这么一波这个存储了",
+   "pred": "就是它是最贵的这么一波这个存储了",
+   "teacher2": "好就是它是最贵的这么一波这个存储了",
+   "verdict": "neither",
+   "sec": 0.225
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000175__L0.jpg",
+   "ref": "Zhan I 高效的这个高带宽内存",
+   "pred": " 高效的这个高带宽内存",
+   "teacher2": "Zhan | 高效的这个高带宽内存",
+   "verdict": "neither",
+   "sec": 0.287
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000177__L0.jpg",
+   "ref": "Zhan | 就是说你现在所有这个大模型公司",
+   "pred": " 就是说你现在所有这个大模型公司",
+   "teacher2": "Zhan 就是说你现在所有这个大模型公司",
+   "verdict": "neither",
+   "sec": 0.196
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000180__L0.jpg",
+   "ref": "你买显卡",
+   "pred": " 买显点",
+   "teacher2": "你买显卡吗",
+   "verdict": "neither",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000186__L0.jpg",
+   "ref": "它就得跟着上涨",
+   "pred": " 它就得跟着上涨",
+   "teacher2": "它就得跟着上涨",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000196__L0.jpg",
+   "ref": "Zhan | 尤其是这些国外的这个股市",
+   "pred": " 尤其是这些国外的这个股市",
+   "teacher2": "尤其是这些国外的这个股市",
+   "verdict": "neither",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000198__L0.jpg",
+   "ref": "这是我的这么一个观点",
+   "pred": " 这是我的这么一个观点",
+   "teacher2": "这是我的这么一个观点",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000200__L0.jpg",
+   "ref": "也是用非常浅显的一个语言",
+   "pred": " 也是用非常显的一个语言",
+   "teacher2": "Zhan | 也是用非常浅显的一个语言",
+   "verdict": "neither",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000202__L0.jpg",
+   "ref": "Zhan I 做了一个比较就是详细的解读",
+   "pred": " 做了一个比较就是详细的解读",
+   "teacher2": "Zhan | 做了一个比较就是详细的解读",
+   "verdict": "neither",
+   "sec": 0.156
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000204__L0.jpg",
+   "ref": "ZhanI 李老师一个问题",
+   "pred": " 李老师一个问题",
+   "teacher2": "Zhan1 李老师一个问题",
+   "verdict": "neither",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000206__L0.jpg",
+   "ref": "00.00 kW 就是韩国人民的那种狂欢之情",
+   "pred": "0 就是韩国人民的那种狂欢之情",
+   "teacher2": "00:00 now 就是韩国人民的那种狂欢之情",
+   "verdict": "neither",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000209__L0.jpg",
+   "ref": "Zhan | 从一个狂欢到狂跌到道歉这个过程",
+   "pred": " 从一个狂欢到狂跌到道歉这个过程",
+   "teacher2": "Zhan | 从一个狂欢到狂跌到道歉这个过程",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000211__L0.jpg",
+   "ref": "比如说值得我们参考的",
+   "pred": " 比如说值得我们参考的",
+   "teacher2": "Zhan | 比如说值得我们参考的",
+   "verdict": "neither",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000213__L0.jpg",
+   "ref": "Zhan | 应该说跟全球的一些这个",
+   "pred": " 应该说跟全球的一些这个",
+   "teacher2": "Zhan | 应该说跟全球的一些这个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000242__L1.jpg",
+   "ref": "（韩国）央行开始警觉了",
+   "pred": "韩国）央行开始警觉了",
+   "teacher2": "（韩国）央行开始警觉了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.138
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000255__L1.jpg",
+   "ref": "雨天收伞这样的一个行为",
+   "pred": "雨天收这样的一个行为",
+   "teacher2": "雨天收伞这样的一个行为",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.139
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000272__L0.jpg",
+   "ref": "本土的声音应该把它弘扬起来",
+   "pred": "本士的声音应该把它弘扬起来",
+   "teacher2": "本土的声音应该把它弘扬起来",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000279__L0.jpg",
+   "ref": "这个是也是比较可悲的一面",
+   "pred": "这个是也是比较可息的一面",
+   "teacher2": "这个是也是比较可悲的一面",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000281__L0.jpg",
+   "ref": "那么在您看来吧",
+   "pred": " 那么在您看来吧",
+   "teacher2": "那么在您看来吧",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000290__L0.jpg",
+   "ref": "Zhan I 因为人类科技历史的车轮滚滚向前",
+   "pred": " 因为人类科技历史的车轮滚滚向前",
+   "teacher2": "Zhan | 因为人类科技历史的车轮滚滚向前",
+   "verdict": "neither",
+   "sec": 0.192
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000292__L0.jpg",
+   "ref": "Zhan | 当前这种程度的股市波动可以影响的",
+   "pred": "当前这种程度的股市波动可以影响的",
+   "teacher2": "Zhan | 当前这种程度的股市波动可以影响的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.172
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000294__L0.jpg",
+   "ref": "Zhan I 确实可能会对科技造成一些阻碍",
+   "pred": "的 确实可能会对科技造成一些阻得",
+   "teacher2": "Zhan | 确实可能会对科技造成一些阻碍",
+   "verdict": "neither",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000296__L0.jpg",
+   "ref": "Zhan | 因为你现在来看",
+   "pred": " 因为你现在来看",
+   "teacher2": "Zhan 因为你现在来看",
+   "verdict": "neither",
+   "sec": 0.128
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000298__L0.jpg",
+   "ref": "速度依然是势不可挡",
+   "pred": " 速度依然是势不可挡",
+   "teacher2": "Zhan | 速度依然是势不可挡",
+   "verdict": "neither",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000299__L0.jpg",
+   "ref": "有多少雷没爆？",
+   "pred": "有多少康与妹”",
+   "teacher2": "有多少雷没爆？",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000307__L0.jpg",
+   "ref": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "pred": "2pan博士讲的一个产业的车轮是滚滚向前的",
+   "teacher2": "Zhan博士讲的一个产业的车轮是滚滚向前的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000313__L0.jpg",
+   "ref": "高点 所以我们现在从7月29日开始",
+   "pred": "所以我们现在从7月29日开始反弹",
+   "teacher2": "高点 所以我们现在从7月29日开始快速反弹",
+   "verdict": "neither",
+   "sec": 0.189
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000319__L0.jpg",
+   "ref": "怎么样善后",
+   "pred": "怎么样样言局",
+   "teacher2": "怎么样善后",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000330__L0.jpg",
+   "ref": "个下行之后的一个修复",
+   "pred": "一个下行之后的一个修复",
+   "teacher2": "一个下行之后的一个修复",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.145
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000332__L0.jpg",
+   "ref": "就最激烈的第一波强制平仓我感觉是已经过去了",
+   "pred": "就最激烈的第点波强制平仓我感觉是已经过去了",
+   "teacher2": "就最激烈的第一波强制平仓我感觉是已经过去了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.14
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000347__L0.jpg",
+   "ref": "Zhan 然后SK海力士",
+   "pred": "然后8K海力士",
+   "teacher2": "Zhan！然后SK海力士",
+   "verdict": "neither",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000353__L0.jpg",
+   "ref": "Zha我是第一次看到的",
+   "pred": "我是第一次看到的",
+   "teacher2": "Zha我是第一次看到的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000355__L0.jpg",
+   "ref": "就以SK海力士的目标价的话",
+   "pred": "就以6K海力士的目标价的话",
+   "teacher2": "就以SK海力士的目标价的话",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000367__L0.jpg",
+   "ref": "毅然决然地踏入了这样很浅显的陷阱之中",
+   "pred": "毅然决然地踏入了这样很送显的陷阱之中",
+   "teacher2": "毅然决然地踏入了这样很浅显的陷阱之中",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000385__L1.jpg",
+   "ref": "“不患贫就患不均”是吧",
+   "pred": "“不患 贫就患 不均”是吧",
+   "teacher2": "“不患贫就患不均”是吧",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000389__L0.jpg",
+   "ref": "那同事乙就不平衡了",
+   "pred": "那同事了就不平衡了",
+   "teacher2": "那同事乙就不平衡了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.12
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000442__L0.jpg",
+   "ref": "Zhan | 那与此同时",
+   "pred": "那与此同时",
+   "teacher2": "Zhan 那与此同时",
+   "verdict": "neither",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000446__L0.jpg",
+   "ref": "一些政策上的扶持和帮助",
+   "pred": "一些政策上的持持和帮助",
+   "teacher2": "一些政策上的扶持和帮助",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.141
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000458__L0.jpg",
+   "ref": "Zhan | 然后三星电机",
+   "pred": "然后三星电机",
+   "teacher2": "Zhan 然后三星电机",
+   "verdict": "neither",
+   "sec": 0.139
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000460__L0.jpg",
+   "ref": "Zhan | 真是绝了",
+   "pred": " 真是绝了",
+   "teacher2": "Zhan！真是绝了",
+   "verdict": "neither",
+   "sec": 0.153
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000462__L0.jpg",
+   "ref": "Zhan | 但可实际上",
+   "pred": " 但可实际上",
+   "teacher2": "Zhan | 但可实际上",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000470__L0.jpg",
+   "ref": "他以死买了4个就是分散风险了",
+   "pred": "他以为买了4个就是分散风险了",
+   "teacher2": "他以为买了4个就是分散风险了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000476__L0.jpg",
+   "ref": "Zha那接下来这个问题",
+   "pred": "那接下来这个问题",
+   "teacher2": "那接下来这个问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000520__L0.jpg",
+   "ref": "我们就就能够依次看到全球各个市场",
+   "pred": "我们就能够依次看到全球各个市场",
+   "teacher2": "我们就能够依次看到全球各个市场",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.133
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000527__L0.jpg",
+   "ref": "Zha通过韩国这个经验",
+   "pred": "通过韩国这个经验",
+   "teacher2": "Zh通过韩国这个经验",
+   "verdict": "neither",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000546__L0.jpg",
+   "ref": "而且还是高杠杆的资本博弈里",
+   "pred": "而且还是高杠杆的资本博平里",
+   "teacher2": "而且还是高杠杆的资本博弈里",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.144
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000548__L0.jpg",
+   "ref": "最终你只能成为市场清算的流动性的一个蚂蚁",
+   "pred": "最终你只能成为市场清算的流动性的一个吗",
+   "teacher2": "最终你只能成为市场清算的流动性的一个蚂蚁",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000552__L0.jpg",
+   "ref": "Zha你一定要保住本金",
+   "pred": "你一定要保住本金",
+   "teacher2": "Zha你一定要保住本金",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.143
+  },
+  {
+   "crop": "BV15huj6bEjr__f_000568__L0.jpg",
+   "ref": "氏位的时候才是进场的时机",
+   "pred": "低位的时候才是进场的时机",
+   "teacher2": "低位的时候才是进场的时机",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.157
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000017__L0.jpg",
+   "ref": "现代暴涨3.44%不是推荐",
+   "pred": "现代暴涨3.44% 不是推荐",
+   "teacher2": "现代暴涨3.44% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.15
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000023__L0.jpg",
+   "ref": "便到市场出现了暴涨",
+   "pred": "使到市场出现了暴涨",
+   "teacher2": "使到市场出现了暴涨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000029__L0.jpg",
+   "ref": "8942美元/盎司这个地方还是过度了",
+   "pred": "3942美元/盎司这个地方还是过度了",
+   "teacher2": "3942美元/盎司这个地方还是过度了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.176
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000038__L0.jpg",
+   "ref": "我生续发了三个视频提醒贵金属将要巨震",
+   "pred": "我连续发了三个视频提醒贵金属将要巨震",
+   "teacher2": "我连续发了三个视频提醒贵金属将要巨震",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000069__L0.jpg",
+   "ref": "1月29日5.600美元/盎司",
+   "pred": "1月29日5,600美元/盎司",
+   "teacher2": "1月29日5,600美元/盎司",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000083__L0.jpg",
+   "ref": "我们就每天要跟大家读",
+   "pred": "我们就每天要跟大家读一下",
+   "teacher2": "我们就每天要跟大家读一下",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.128
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000101__L0.jpg",
+   "ref": "如果能接受就可以买买",
+   "pred": "如果能接受就可以买",
+   "teacher2": "如果能接受就可以买",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000107__L1.jpg",
+   "ref": "资战八雪",
+   "pred": "强",
+   "teacher2": "资战雷",
+   "verdict": "neither",
+   "sec": 0.148
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000127__L0.jpg",
+   "ref": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "pred": "在其他的股票反弹的时候稍微调整一下不是推荐",
+   "teacher2": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.156
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000129__L0.jpg",
+   "ref": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "pred": "在其他的股票反弹的时候稍微调整一下不是推荐",
+   "teacher2": "在其他的股票反弹的时候稍微调整一下 不是推荐",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.17
+  },
+  {
+   "crop": "BV1C2M66kES9__f_000132__L0.jpg",
+   "ref": "这个只是正常的的",
+   "pred": "这个只是正常的",
+   "teacher2": "这个只是正常的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.136
+  },
+  {
+   "crop": "BV1Qiuz6WE7t__f_000106__L0.jpg",
+   "ref": "比较崎岖的反弹",
+   "pred": "比较临的反弹",
+   "teacher2": "比较崎岖的反弹",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.11
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000052__L0.jpg",
+   "ref": "银行小涨2.22%不是推荐",
+   "pred": "银行小涨2.22% 不是推荐",
+   "teacher2": "银行小涨2.22% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.16
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000054__L0.jpg",
+   "ref": "保险大涨1.26%不是推荐",
+   "pred": "保险大涨1.26% 不是推荐",
+   "teacher2": "保险大涨1.26% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.147
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000067__L0.jpg",
+   "ref": "连续用了三个月的时间",
+   "pred": "连续用了一个月的时间",
+   "teacher2": "连续用了一个月的时间",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.126
+  },
+  {
+   "crop": "BV1Ua8Q6TE1t__f_000113__L0.jpg",
+   "ref": "虎视眈眈的这么三个过程",
+   "pred": "虎视眈眈的这么一个过程",
+   "teacher2": "虎视眈眈的这么一个过程",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.158
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000055__L0.jpg",
+   "ref": "这这个是要小心一些的的",
+   "pred": "这个是要小心一些的",
+   "teacher2": "这个是要小心一些的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000085__L0.jpg",
+   "ref": "而还没有爆仑的",
+   "pred": "而还没有爆仓的",
+   "teacher2": "而还没有爆仓的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.134
+  },
+  {
+   "crop": "BV1WaNi6REYf__f_000089__L0.jpg",
+   "ref": "现现在都啥时候了",
+   "pred": "现在都啥时候了",
+   "teacher2": "现在都啥时候了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000039__L0.jpg",
+   "ref": "万二他成功了也有可能",
+   "pred": "万一他成功了也有可能",
+   "teacher2": "万一他成功了也有可能",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.112
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000101__L0.jpg",
+   "ref": "置換出他們的內存了",
+   "pred": "置换出他们的内存了",
+   "teacher2": "置换出他们的内存了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV1dV3e6DE8U__f_000103__L0.jpg",
+   "ref": "估计佘全球来应对",
+   "pred": "估计要全球来应对",
+   "teacher2": "估计要全球来应对",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV1fuK265EnN__f_000031__L0.jpg",
+   "ref": "真真实当时也是是数了的的",
+   "pred": "其实当时也是救了的",
+   "teacher2": "其实当时也是救了的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.136
+  },
+  {
+   "crop": "BV1fuK265EnN__f_000043__L0.jpg",
+   "ref": "哪些是可以数的",
+   "pred": "哪些是可以救的",
+   "teacher2": "哪些是可以救的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1fuK265EnN__f_000065__L0.jpg",
+   "ref": "还有我想韩国可以出招",
+   "pred": "还有我想韩国可以出一招",
+   "teacher2": "还有我想韩国可以出一招",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000028__L0.jpg",
+   "ref": "之后四天迅猛的反反弹",
+   "pred": "之后四天迅猛的反弹",
+   "teacher2": "之后四天迅猛的反弹",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.132
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000034__L0.jpg",
+   "ref": "海力士暴涨6.85% 不是推行",
+   "pred": "海力士暴涨6.85% 不是推荐",
+   "teacher2": "海力士暴涨6.85% 不是推荐",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000051__L0.jpg",
+   "ref": "像龙二龙二这样的一个反弹也是非常明显",
+   "pred": "像龙一龙二这样的一个反弹也是非常明显",
+   "teacher2": "像龙一龙二这样的一个反弹也是非常明显",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV1imMC6BEgZ__f_000107__L0.jpg",
+   "ref": "市场的急速下行和今天的剧烈反弹的亏照吗",
+   "pred": "市场的急速下行和今天的剧烈反弹的写照吗",
+   "teacher2": "市场的急速下行和今天的剧烈反弹的写照吗",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.156
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000045__L0.jpg",
+   "ref": "达到美国太空探索技术公司上市的目5",
+   "pred": "达到美国太空探索技术公司上市的目的",
+   "teacher2": "达到美国太空探索技术公司上市的目的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000057__L0.jpg",
+   "ref": "他不是用这些伎俩",
+   "pred": "他不是用这些使俩",
+   "teacher2": "他不是用这些伎俩",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.126
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000081__L0.jpg",
+   "ref": "他把韩国所有的散户加了枉杆之后",
+   "pred": "他把韩国所有的散户加了杠杆之后",
+   "teacher2": "他把韩国所有的散户加了枉杆之后",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.168
+  },
+  {
+   "crop": "BV1kx3G6PEFP__f_000097__L0.jpg",
+   "ref": "我高管管而皇之减持的",
+   "pred": "我高管堂而皇之减持的",
+   "teacher2": "我高管堂而皇之减持的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000036__L0.jpg",
+   "ref": "这个就是危机的刺破美股泡沫的二根钉",
+   "pred": "这个就是危机的刺破美股泡沫的一根针",
+   "teacher2": "这个就是危机的刺破美股泡沫的一根针",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000079__L0.jpg",
+   "ref": "摘美股牛市的桃子",
+   "pred": "掏美股牛市的挑子",
+   "teacher2": "摘美股牛市的桃子",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000110__L1.jpg",
+   "ref": "大模型冲击的话",
+   "pred": "大模型一冲击的话",
+   "teacher2": "大模型冲击的话",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000111__L1.jpg",
+   "ref": "大模型二冲击的话",
+   "pred": "大模型一冲击的话",
+   "teacher2": "大模型一冲击的话",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.126
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000124__L0.jpg",
+   "ref": "杠杠就要谨慎了",
+   "pred": "杠杆就要谨慎了",
+   "teacher2": "杠杆就要谨慎了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.113
+  },
+  {
+   "crop": "BV1p5bQ6dEU8__f_000127__L0.jpg",
+   "ref": "谈谈刺破美股泡沫的三根钉",
+   "pred": "谈谈刺破美股泡沫的三根针",
+   "teacher2": "谈谈刺破美股泡沫的三根针",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000011__L0.jpg",
+   "ref": "跟随政府入股的投资者赚的盆满钵满",
+   "pred": "跟随政府入股的投资者赚的金满本满",
+   "teacher2": "跟随政府入股的投资者赚的盆满钵满",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.155
+  },
+  {
+   "crop": "BV1uEtH6mEY6__f_000057__L0.jpg",
+   "ref": "再加上沃仟先生讲话之后",
+   "pred": "再加上沃什先生讲话之后",
+   "teacher2": "再加上沃什先生讲话之后",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.141
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000010__L0.jpg",
+   "ref": "第三个巴菲特对当下美股市场投机泛滥的现",
+   "pred": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "teacher2": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000012__L0.jpg",
+   "ref": "第三个巴菲特对当下美股市场投机泛滥的现",
+   "pred": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "teacher2": "第二个巴菲特对当下美股市场投机泛滥的现",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.18
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000019__L0.jpg",
+   "ref": "想要挖掘真实投资价值标的很难",
+   "pred": "想要控拥真实投资价值标的很难",
+   "teacher2": "想要挖掘真实投资价值标的很难",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.159
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000043__L0.jpg",
+   "ref": "作为终身践行价值投资的投资者",
+   "pred": "作为终身跟行价值投资的投资者",
+   "teacher2": "作为终身践行价值投资的投资者",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.189
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000049__L0.jpg",
+   "ref": "严格恪守投资纪律",
+   "pred": "严格格守投资纪律",
+   "teacher2": "严格恪守投资纪律",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000057__L0.jpg",
+   "ref": "大多数时间市场都处于后二种状态",
+   "pred": "大多数时间市场都处于后一种状态",
+   "teacher2": "大多数时间市场都处于后一种状态",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.194
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000059__L0.jpg",
+   "ref": "他进一步剖析市场投机风气根深蒂固的底层",
+   "pred": "他进一步部析市场投机风气根深固的底层",
+   "teacher2": "他进一步剖析市场投机风气根深蒂固的底层",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.175
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000061__L0.jpg",
+   "ref": "人类天然热衷于投机博弈",
+   "pred": "人类天然热衷于投机博实",
+   "teacher2": "人类天然热衷于投机博弈",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1xBK56NEro__f_000071__L0.jpg",
+   "ref": "我觉得在这么二个彷徨的时候",
+   "pred": "我觉得在这么一个彷徨的时候",
+   "teacher2": "我觉得在这么一个彷徨的时候",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000067__L0.jpg",
+   "ref": "前一段时间道指还过9倍的PB",
+   "pred": "前一段时间道指还到过9倍的PB",
+   "teacher2": "前一段时间道指还到过9倍的PB",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.185
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000090__L0.jpg",
+   "ref": "(从)散户朋友的手中",
+   "pred": "(从）散户朋友的手中",
+   "teacher2": "(从)散户朋友的手中",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.173
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000114__L0.jpg",
+   "ref": "什么时候退学的的",
+   "pred": "什么时候退学的",
+   "teacher2": "什么时候退学的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.119
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000134__L0.jpg",
+   "ref": "1月份涨了3.476%大阳光",
+   "pred": "1月份涨了3.476%大阳线",
+   "teacher2": "1月份涨了3.476%大阳线",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000149__L0.jpg",
+   "ref": "（总市值）创下了130万亿元的历史的新高",
+   "pred": "(总市值）创下了130万亿元的历史的新高",
+   "teacher2": "（总市值）创下了130万亿元的历史的新高",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.165
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000029__L0.jpg",
+   "ref": "这个我们有待商榷",
+   "pred": "这个我们有待商格",
+   "teacher2": "这个我们有待商榷",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000074__L0.jpg",
+   "ref": "我觉得都是一个非常巨大的挑战",
+   "pred": "我觉得都是三个非常巨大的挑战",
+   "teacher2": "我觉得都是一个非常巨大的挑战",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.137
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000164__L0.jpg",
+   "ref": "它是一个需要可能还并不是一个",
+   "pred": "它是一个需要可能还并不是三个",
+   "teacher2": "它是一个需要可能还并不是一个",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.129
+  },
+  {
+   "crop": "BV1jKstzJEAg__f_000025__L0.jpg",
+   "ref": "结果恰好中了主力的圈套",
+   "pred": "结果恰好中了主力的配套",
+   "teacher2": "结果恰好中了主力的圈套",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV16FWyzeEr5__f_000106__L0.jpg",
+   "ref": "还是要回归到做好人买好股",
+   "pred": "还是要回归到好人买好股",
+   "teacher2": "还是要回归到做好人买好股",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.146
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000017__L0.jpg",
+   "ref": "连续两天超过4,000家了",
+   "pred": "连续两天超过5,00了",
+   "teacher2": "连续两天超过4,000家了",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000020__L0.jpg",
+   "ref": "这个也意味着市场是否有转机的出现",
+   "pred": "这个也意味着市场是不有转机的出现",
+   "teacher2": "这个也意味着市场是否有转机的出现",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.139
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000098__L0.jpg",
+   "ref": "我觉得也要引起充分的重视",
+   "pred": "我觉得也要引起充分的量级",
+   "teacher2": "我觉得也要引起充分的重视",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.114
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000100__L0.jpg",
+   "ref": "当民众开始形成一股热潮的时候",
+   "pred": "当5众开始一股热税的时候",
+   "teacher2": "当民众开始形成一股热潮的时候",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.174
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000113__L0.jpg",
+   "ref": "只不过大部分人都是在3,900购买",
+   "pred": "只不过大部分人都是在3,900买",
+   "teacher2": "只不过大部分人都是在3,900购买",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1fvW7zRE4Q__f_000126__L0.jpg",
+   "ref": "没有人买的时候来配置可能会比",
+   "pred": "没有人买的时候来显可能比",
+   "teacher2": "没有人买的时候来配置可能会比",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.209
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000015__L0.jpg",
+   "ref": "它已经形成了二个上行的惯性",
+   "pred": "它已经形成了一个上行的惯性",
+   "teacher2": "它已经形成了一个上行的惯性",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.253
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000018__L0.jpg",
+   "ref": "车不可破的上涨的这样的一个印象",
+   "pred": "牢不可破的上涨的这样的一个印象",
+   "teacher2": "牢不可破的上涨的这样的一个印象",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.178
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000133__L0.jpg",
+   "ref": "1月份涨了3.476%大阳光",
+   "pred": "1月份涨了3.476%大阳线",
+   "teacher2": "1月份涨了3.476%大阳线",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.203
+  },
+  {
+   "crop": "BV11RASzzEuP__f_000156__L0.jpg",
+   "ref": "但好好股票不要害怕",
+   "pred": "但好股票不要怕",
+   "teacher2": "但好股票不要怕",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.167
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000046__L0.jpg",
+   "ref": "而且昨天4.500家",
+   "pred": "而且昨天4,500家",
+   "teacher2": "而且昨天4,500家",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.189
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000065__L0.jpg",
+   "ref": "对这个群体服务是不定的",
+   "pred": "对这个群体服务是不足的",
+   "teacher2": "对这个群体服务是不足的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000130__L0.jpg",
+   "ref": "谩骂、围攻、威胁和恐吓",
+   "pred": "漫骂、围攻、威胁和恐吓",
+   "teacher2": "谩骂、围攻、威胁和恐吓",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000133__L0.jpg",
+   "ref": "谁告诉夫家要从进攻变成防御",
+   "pred": "谁告诉大家要从进攻变成防御",
+   "teacher2": "谁告诉大家要从进攻变成防御",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.121
+  },
+  {
+   "crop": "BV12JwizAEs5__f_000139__L0.jpg",
+   "ref": "有金色金属要巨震",
+   "pred": "有色金属要巨震",
+   "teacher2": "有色金属要巨震",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.1
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000021__L0.jpg",
+   "ref": "8. 36PB这个地方",
+   "pred": "8.36PB这个地方",
+   "teacher2": "8. 36PB这个地方",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.129
+  },
+  {
+   "crop": "BV12yFfz4EcR__f_000140__L0.jpg",
+   "ref": "所以他才要三个",
+   "pred": "所以他才要一个",
+   "teacher2": "所以他才要一个",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.119
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000009__L0.jpg",
+   "ref": "其中中后台非客户接触岗位者当其冲",
+   "pred": "其中中后台非客户接触岗位首当其冲",
+   "teacher2": "其中中后台非客户接触岗位首当其冲",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000048__L0.jpg",
+   "ref": "它的总量技术进步它会淘汰人",
+   "pred": "它的总量技术进步它会流为人",
+   "teacher2": "它的总量技术进步它会淘汰人",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV148AjzmEcn__f_000054__L0.jpg",
+   "ref": "这样给大家提供这样二个问题",
+   "pred": "这样给大家提供这样一个问题",
+   "teacher2": "这样给大家提供这样一个问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.164
+  },
+  {
+   "crop": "BV15VFrzREsW__f_000016__L0.jpg",
+   "ref": "第二呢责金屬的巨震",
+   "pred": "第二呢贵金属的巨震",
+   "teacher2": "第二呢贵金属的巨震",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV15VFrzREsW__f_000062__L0.jpg",
+   "ref": "这个误区可夫了",
+   "pred": "这个误区可大了",
+   "teacher2": "这个误区可大了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000024__L0.jpg",
+   "ref": "第三个预测",
+   "pred": "第二个预测",
+   "teacher2": "第二个预测",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000038__L0.jpg",
+   "ref": "第二个预测下周成交量有可能会下来了",
+   "pred": "第三个预测下周成交量有可能会下来了",
+   "teacher2": "第三个预测下周成交量有可能会下来了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV18hksB4ECC__f_000107__L0.jpg",
+   "ref": "各类结构性货币政策工具利率",
+   "pred": "(各类结构性货币政策工具）利率",
+   "teacher2": "(各类结构性货币政策工具)利率",
+   "verdict": "neither",
+   "sec": 0.14
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000071__L0.jpg",
+   "ref": "这是一个生观价值观世界观的问题",
+   "pred": "这是一个人生观价值观世界观的问题",
+   "teacher2": "这是一个人生观价值观世界观的问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.177
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000096__L0.jpg",
+   "ref": "发挥失常也顶多是二个211",
+   "pred": "发挥失常也顶多是一个211",
+   "teacher2": "发挥失常也顶多是一个211",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000101__L0.jpg",
+   "ref": "那如果就是一个三本的水平",
+   "pred": "那如果就是一个二本的水平",
+   "teacher2": "那如果就是一个二本的水平",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.162
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000135__L0.jpg",
+   "ref": "只有好股票有分红红",
+   "pred": "只有好股票有分红",
+   "teacher2": "只有好股票有分红",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.213
+  },
+  {
+   "crop": "BV19qzvBHEB4__f_000141__L0.jpg",
+   "ref": "要不然就羡慕嫉妒恨",
+   "pred": "要不然就募蒸炼护恨",
+   "teacher2": "要不然就羡慕嫉妒恨",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.152
+  },
+  {
+   "crop": "BV1NecszcEgt__f_000020__L0.jpg",
+   "ref": "今天天要是是缩量了",
+   "pred": "今天主要是缩量了",
+   "teacher2": "今天主要是缩量了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.129
+  },
+  {
+   "crop": "BV1NecszcEgt__f_000055__L0.jpg",
+   "ref": "万二它有修正的时候",
+   "pred": "万一它有修正的时候",
+   "teacher2": "万一它有修正的时候",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.124
+  },
+  {
+   "crop": "BV1NecszcEgt__f_000096__L0.jpg",
+   "ref": "是巴菲特先生投资B股",
+   "pred": "是巴菲特先生投资日股",
+   "teacher2": "是巴菲特先生投资日股",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000033__L0.jpg",
+   "ref": "没有这个概念等等层出不分",
+   "pred": "没有这个概念等等层出不穷",
+   "teacher2": "没有这个概念等等层出不穷",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.127
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000059__L0.jpg",
+   "ref": "电子通讯、国防军工、计算机、基础化工",
+   "pred": "电子通识、国防军工、计算机、基础化工",
+   "teacher2": "电子通讯、国防军工、计算机、基础化工",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.154
+  },
+  {
+   "crop": "BV1NtkjBtEvc__f_000076__L0.jpg",
+   "ref": "还是是可以期待的",
+   "pred": "还是可以期待的",
+   "teacher2": "还是可以期待的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.122
+  },
+  {
+   "crop": "BV1SUNuzuEQG__f_000028__L0.jpg",
+   "ref": "恒指还是微微地（涨）0.49%",
+   "pred": "恒指还是微微地（涨) 0.49%",
+   "teacher2": "恒指还是微微地（涨）0.49%",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.204
+  },
+  {
+   "crop": "BV1SUNuzuEQG__f_000035__L0.jpg",
+   "ref": "值得=提是油价价",
+   "pred": "值得一提是油价",
+   "teacher2": "值得一提是油价",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.123
+  },
+  {
+   "crop": "BV1SUNuzuEQG__f_000070__L0.jpg",
+   "ref": "我们一直呼呼记次的",
+   "pred": "我们一直呼吁已久的",
+   "teacher2": "我们一直呼吁已久的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.135
+  },
+  {
+   "crop": "BV1Shc6z7EmT__f_000045__L0.jpg",
+   "ref": "这是终极解决问题题",
+   "pred": "这是终极解决问题",
+   "teacher2": "这是终极解决问题",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.13
+  },
+  {
+   "crop": "BV1Shc6z7EmT__f_000097__L0.jpg",
+   "ref": "7*24小时交易的",
+   "pred": "724小时交易的",
+   "teacher2": "7*24小时交易的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.125
+  },
+  {
+   "crop": "BV1Va6qBtEjZ__f_000011__L0.jpg",
+   "ref": "或者是到了三个短期的",
+   "pred": "或者是到了一个短期的",
+   "teacher2": "或者是到了一个短期的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.158
+  },
+  {
+   "crop": "BV1Va6qBtEjZ__f_000038__L0.jpg",
+   "ref": "当空头已经是销声匿迹的时候",
+   "pred": "当空头已经是销声握迹的时候",
+   "teacher2": "当空头已经是销声匿迹的时候",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.156
+  },
+  {
+   "crop": "BV1gNfsBAEYh__f_000017__L0.jpg",
+   "ref": "能不能说散户不能买",
+   "pred": "不能说散户不能买",
+   "teacher2": "不能说散户不能买",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.114
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000008__L0.jpg",
+   "ref": "1但是指數是非常強勁的",
+   "pred": "但是指数是非常强劲的",
+   "teacher2": "但是指数是非常强劲的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.146
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000050__L0.jpg",
+   "ref": "而且港股的这样的二个上行",
+   "pred": "而且港股的这样的一个上行",
+   "teacher2": "而且港股的这样的一个上行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000098__L0.jpg",
+   "ref": "我們在楓窗里是有的",
+   "pred": "我们在橱窗里是有的",
+   "teacher2": "我们在橱窗里是有的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.209
+  },
+  {
+   "crop": "BV1hr6EBBEpU__f_000099__L0.jpg",
+   "ref": "我們在楓窗里是有的",
+   "pred": "我们在橱窗里是有的",
+   "teacher2": "我们在橱窗里是有的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.205
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000008__L0.jpg",
+   "ref": "大幅降息的情况我觉得开始收率了",
+   "pred": "大幅降息的情况我觉得开始收窄了",
+   "teacher2": "大幅降息的情况我觉得开始收窄了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.142
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000021__L0.jpg",
+   "ref": "但有一些国家已经率先开始（加息",
+   "pred": "但有一些国家已经率先开始（加息）",
+   "teacher2": "但有一些国家已经率先开始（加息）",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.193
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000106__L0.jpg",
+   "ref": "更多的还是要留三分谨慎",
+   "pred": "更多的还是要留一分谨慎",
+   "teacher2": "更多的还是要留一分谨慎",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.211
+  },
+  {
+   "crop": "BV1kQcYzSEhy__f_000111__L0.jpg",
+   "ref": "攻守兼备的策略是否更加完整",
+   "pred": "攻守熊备的策略是否更加完整",
+   "teacher2": "攻守兼备的策略是否更加完整",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.139
+  },
+  {
+   "crop": "BV1mgzZBuEfi__f_000039__L0.jpg",
+   "ref": "黄金金出现了飙涨",
+   "pred": "黄金出现了飙涨",
+   "teacher2": "黄金出现了飙涨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.125
+  },
+  {
+   "crop": "BV1mgzZBuEfi__f_000081__L0.jpg",
+   "ref": "是是这么么一个投资情绪",
+   "pred": "是这么一个投资情绪",
+   "teacher2": "是这么一个投资情绪",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000012__L0.jpg",
+   "ref": "0. 43%",
+   "pred": "0.43%",
+   "teacher2": "0.43%",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.208
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000067__L0.jpg",
+   "ref": "(下跌) 22%",
+   "pred": "(下跌）22%",
+   "teacher2": "(下跌) 22%",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.191
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000092__L0.jpg",
+   "ref": "更更不要说说1929年了",
+   "pred": "更不要说1929年了",
+   "teacher2": "更不要说1929年了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.16
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000134__L0.jpg",
+   "ref": "那我觉得应对措施之",
+   "pred": "那我觉得应对措施之一",
+   "teacher2": "那我觉得应对措施之一",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1oqAhzuEiU__f_000194__L0.jpg",
+   "ref": "切一切要做好应对",
+   "pred": "一切一切要做好应对",
+   "teacher2": "一切一切要做好应对",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.23
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000046__L0.jpg",
+   "ref": "但很多的投資人他持有一天的的",
+   "pred": "但很多的投资人他持有一天的",
+   "teacher2": "但很多的投资人他持有一天的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.242
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000054__L0.jpg",
+   "ref": "其实没那么玄乎",
+   "pred": "其实没那么之乎",
+   "teacher2": "其实没那么玄乎",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.179
+  },
+  {
+   "crop": "BV1p6cBzYEko__f_000097__L0.jpg",
+   "ref": "建议都是数千年了",
+   "pred": "建议都是数十年了",
+   "teacher2": "建议都是数十年了",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.227
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000010__L0.jpg",
+   "ref": "是是3,824家待活",
+   "pred": "是3,824家待涨",
+   "teacher2": "是3,824家待涨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.203
+  },
+  {
+   "crop": "BV1pMcJzkENU__f_000069__L0.jpg",
+   "ref": "数倍的这样的二个上涨",
+   "pred": "翻倍的这样的一个上涨",
+   "teacher2": "翻倍的这样的一个上涨",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.286
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000021__L0.jpg",
+   "ref": "在全球的主要经济体里面是名列前茅的",
+   "pred": "在全球的主要经济体里面是名列前募的",
+   "teacher2": "在全球的主要经济体里面是名列前茅的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.245
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000022__L0.jpg",
+   "ref": "在全球的主要经济体里面是名列前茅的",
+   "pred": "在全球的主要经济体里面是名列前募的",
+   "teacher2": "在全球的主要经济体里面是名列前茅的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.183
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000042__L0.jpg",
+   "ref": "2025年能够取得这么三个成绩",
+   "pred": "2025年能够取得这么一个成绩",
+   "teacher2": "2025年能够取得这么一个成绩",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.184
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000044__L0.jpg",
+   "ref": "2025年能够取得这么三个成绩",
+   "pred": "2025年能够取得这么一个成绩",
+   "teacher2": "2025年能够取得这么一个成绩",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.256
+  },
+  {
+   "crop": "BV1vokaBXEGT__f_000064__L0.jpg",
+   "ref": "今天红利跟央企是有了二个明显的上行",
+   "pred": "今天红利跟央企是有了一个明显的上行",
+   "teacher2": "今天红利跟央企是有了一个明显的上行",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.163
+  },
+  {
+   "crop": "BV1w1wvz4E26__f_000070__L0.jpg",
+   "ref": "冰子之后它有没有掉下来",
+   "pred": "涨了之后它有没有掉下来",
+   "teacher2": "涨了之后它有没有掉下来",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.161
+  },
+  {
+   "crop": "BV1w1wvz4E26__f_000097__L0.jpg",
+   "ref": "他们需要资讯的",
+   "pred": "他们需要资评的",
+   "teacher2": "他们需要资讯的",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.205
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000007__L0.jpg",
+   "ref": "亿亿以上的股票投资人组成",
+   "pred": "2亿以上的股票投资人组成",
+   "teacher2": "2亿以上的股票投资人组成",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.206
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000015__L0.jpg",
+   "ref": "市场建设的最大的功",
+   "pred": "市场建设的最大的功臣",
+   "teacher2": "市场建设的最大的功臣",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.166
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000056__L0.jpg",
+   "ref": "[来供出它应有的的",
+   "pred": "来付出它应有的",
+   "teacher2": "来付出它应有的",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.208
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000076__L0.jpg",
+   "ref": "买最好的公司才能免去这个烦恼",
+   "pred": "买最好的公司才能免去这个烦应",
+   "teacher2": "买最好的公司才能免去这个烦恼",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.222
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000093__L0.jpg",
+   "ref": "不要去这些ST、*ST、退市（公司",
+   "pred": "不要去这些ST、*ST、退市（公司）",
+   "teacher2": "不要去这些ST、*ST、退市（公司）",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.307
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000095__L0.jpg",
+   "ref": "给他们有瓜葛之后再去寻找法律保护",
+   "pred": "给他们有瓜募之后再去寻找法律保护",
+   "teacher2": "给他们有瓜葛之后再去寻找法律保护",
+   "verdict": "teacher_keeps_ref",
+   "sec": 0.19
+  },
+  {
+   "crop": "BV1xTfCBCEaL__f_000109__L0.jpg",
+   "ref": "回到底天的上午的市场",
+   "pred": "回到今天的上午的市场",
+   "teacher2": "回到今天的上午的市场",
+   "verdict": "teacher_matches_pred",
+   "sec": 0.229
+  }
+ ]
+}

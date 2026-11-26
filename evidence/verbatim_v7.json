@@ -1,0 +1,104 @@
+{
+  "split": "test",
+  "onnx": "model.onnx",
+  "ref_source": "relabel:_relabel_test.jsonl",
+  "n": 8346,
+  "no_ref": 0,
+  "raw_exact": 87.93,
+  "punct_exact": 90.79,
+  "canon_exact": 93.49,
+  "cer_punct": 0.0134,
+  "ref_chars": 92452,
+  "examples": [
+    {
+      "crop": "BV19wJC6bEG4__f_000006__L0.jpg",
+      "ref": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "raw": "好像是那么一个悲观的气氛笼置着整个市场",
+      "punct": "好像是那么一个悲观的气氛笼置着整个市场"
+    },
+    {
+      "crop": "BV19wJC6bEG4__f_000008__L0.jpg",
+      "ref": "好像是那么一个悲观的气氛笼罩着整个市场",
+      "raw": "好像是那么一个悲观的气氛笼置着整个市场",
+      "punct": "好像是那么一个悲观的气氛笼置着整个市场"
+    },
+    {
+      "crop": "BV19wJC6bEG4__f_000093__L0.jpg",
+      "ref": "大股东增持和上市公司回购、员工持股的开",
+      "raw": "大股东增持和上市公司回购,员工持股的开",
+      "punct": "大股东增持和上市公司回购，员工持股的开"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000015__L1.jpg",
+      "ref": "、作用就不是太大",
+      "raw": ",作用就不是太大",
+      "punct": "，作用就不是太大"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000018__L0.jpg",
+      "ref": "稳定不是去散散户股",
+      "raw": "稳定不是去救散户股",
+      "punct": "稳定不是去救散户股"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000041__L0.jpg",
+      "ref": "不是穩定散戶",
+      "raw": "不是稳定散户",
+      "punct": "不是稳定散户"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000057__L0.jpg",
+      "ref": "撒市不 是等等于奉 献",
+      "raw": "救市不是等于奉献",
+      "punct": "救市不是等于奉献"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000062__L0.jpg",
+      "ref": "还能作为操作建设",
+      "raw": "不能作为操作建议",
+      "punct": "不能作为操作建议"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000066__L1.jpg",
+      "ref": "益率差不多",
+      "raw": "收益率差不多",
+      "punct": "收益率差不多"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000071__L0.jpg",
+      "ref": "绝绝大多数人都对那一点点不",
+      "raw": "绝大多数人都对那一点不",
+      "punct": "绝大多数人都对那一点不"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000087__L0.jpg",
+      "ref": "他他他只要求双位数数",
+      "raw": "他只要求双位数",
+      "punct": "他只要求双位数"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000090__L0.jpg",
+      "ref": "门能他的KPI是5%-6%就",
+      "raw": "可能他的KPI是5%-6%就",
+      "punct": "可能他的KPI是5%-6%就"
+    },
+    {
+      "crop": "BV1Gcsb6aEVs__f_000098__L0.jpg",
+      "ref": "1. 6%",
+      "raw": "1.6%",
+      "punct": "1.6%"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000024__L0.jpg",
+      "ref": "或或者是说救市了",
+      "raw": "或者是说救市了",
+      "punct": "或者是说救市了"
+    },
+    {
+      "crop": "BV1GnJQ6JEUC__f_000026__L0.jpg",
+      "ref": "软银景涨1.75%",
+      "raw": "软银暴涨1.75%",
+      "punct": "软银暴涨1.75%"
+    }
+  ]
+}

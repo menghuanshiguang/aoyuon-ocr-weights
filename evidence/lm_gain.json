@@ -1,0 +1,69 @@
+{
+  "data": "distill/data_v8",
+  "split": "test",
+  "n": 8346,
+  "beam": 8,
+  "note": "λ 扫描在 0.2 权重(int8 model.onnx)上做; 参考=老师原样标签",
+  "greedy": {
+    "exact": 92.51,
+    "cer": 0.99,
+    "ms": 0.48
+  },
+  "full_lm": {
+    "lm": "lm3_full.json",
+    "lm_bytes": 9394232,
+    "runs": [
+      {
+        "weight": 0.1,
+        "exact": 92.85,
+        "cer": 0.95,
+        "ms": 8.05
+      },
+      {
+        "weight": 0.25,
+        "exact": 92.93,
+        "cer": 0.95,
+        "ms": 7.99
+      },
+      {
+        "weight": 0.5,
+        "exact": 92.38,
+        "cer": 1.02,
+        "ms": 7.93
+      }
+    ],
+    "best": {
+      "weight": 0.25,
+      "exact": 92.93
+    }
+  },
+  "pruned_lm": {
+    "lm": "lm3.json (min_count>=2)",
+    "lm_bytes": 3737976,
+    "runs": [
+      {
+        "weight": 0.1,
+        "exact": 92.77,
+        "cer": 0.96,
+        "ms": 8.09
+      },
+      {
+        "weight": 0.25,
+        "exact": 92.76,
+        "cer": 0.98,
+        "ms": 8.03
+      },
+      {
+        "weight": 0.5,
+        "exact": 91.95,
+        "cer": 1.09,
+        "ms": 8.01
+      }
+    ],
+    "best": {
+      "weight": 0.1,
+      "exact": 92.77
+    }
+  },
+  "decision": "增益 +0.42pt(全量 λ0.25) / +0.26pt(剪枝 λ0.1), 解码 0.5->8.0ms/条; 默认不启用, 随包提供剪枝版"
+}

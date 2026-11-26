@@ -1,0 +1,38 @@
+{
+  "data": "distill/data_v9",
+  "split": "test",
+  "n": 8346,
+  "lm": "lm3.json",
+  "lm_bytes": 3737976,
+  "beam": 8,
+  "onnx": "model.onnx",
+  "greedy": {
+    "exact": 92.87,
+    "cer": 0.98,
+    "ms": 1.21
+  },
+  "runs": [
+    {
+      "weight": 0.15,
+      "exact": 93.07,
+      "cer": 0.95,
+      "ms": 21.34
+    },
+    {
+      "weight": 0.25,
+      "exact": 93.06,
+      "cer": 0.95,
+      "ms": 20.79
+    },
+    {
+      "weight": 0.35,
+      "exact": 93.01,
+      "cer": 0.96,
+      "ms": 20.75
+    }
+  ],
+  "best": {
+    "weight": 0.15,
+    "exact": 93.07
+  }
+}

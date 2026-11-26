@@ -1,0 +1,613 @@
+{
+ "frames": 54,
+ "neighbor_on": {
+  "exact": 52,
+  "n": 54,
+  "rate": 0.9629629629629629,
+  "cer": 0.112375533428165,
+  "ref_chars": 703
+ },
+ "neighbor_off": {
+  "exact": 51,
+  "n": 54,
+  "rate": 0.9444444444444444,
+  "cer": 0.11522048364153627,
+  "ref_chars": 703
+ },
+ "bad_on": [
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000154.jpg",
+   "ref": "雷霄资战略LIDAXIAOINVESTMENTSTRATEGY刘纪鹏姜强叶儒刘旭辉推荐从财富之王到零散投资大师私人人、财富管理家、投资顾问第二版",
+   "on": "拿正版书方法：点头像进主页-橱窗",
+   "off": "拿正版书方法：点头像进主页-橱窗",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 29.5,
+   "ms_off": 29.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000160.jpg",
+   "ref": "的判断。在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资风险。",
+   "on": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "off": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "n_on": 2,
+   "n_off": 2,
+   "ms_on": 75.5,
+   "ms_off": 67.6
+  }
+ ],
+ "bad_off": [
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000151.jpg",
+   "ref": "家人、亲人、身体、生活、朋友永远比股票重要",
+   "on": "家人、亲人、身体、生活、朋友永远比股票重要",
+   "off": "家人、亲人、身体、生活、朋友永远比股票",
+   "n_on": 2,
+   "n_off": 1,
+   "ms_on": 44.0,
+   "ms_off": 36.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000154.jpg",
+   "ref": "雷霄资战略LIDAXIAOINVESTMENTSTRATEGY刘纪鹏姜强叶儒刘旭辉推荐从财富之王到零散投资大师私人人、财富管理家、投资顾问第二版",
+   "on": "拿正版书方法：点头像进主页-橱窗",
+   "off": "拿正版书方法：点头像进主页-橱窗",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 29.5,
+   "ms_off": 29.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000160.jpg",
+   "ref": "的判断。在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资风险。",
+   "on": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "off": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "n_on": 2,
+   "n_off": 2,
+   "ms_on": 75.5,
+   "ms_off": 67.6
+  }
+ ],
+ "rows": [
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000001.jpg",
+   "ref": "周五的美股",
+   "on": "周五的美股",
+   "off": "周五的美股",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.0,
+   "ms_off": 22.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000004.jpg",
+   "ref": "新上市的人工智能大模型跌8.5%",
+   "on": "新上市的人工智能大模型跌8.5%",
+   "off": "新上市的人工智能大模型跌8.5%",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 34.0,
+   "ms_off": 37.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000007.jpg",
+   "ref": "美光是跌14%",
+   "on": "美光是跌14%",
+   "off": "美光是跌14%",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 16.5,
+   "ms_off": 16.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000010.jpg",
+   "ref": "闪迪跌16%",
+   "on": "闪迪跌16%",
+   "off": "闪迪跌16%",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 26.5,
+   "ms_off": 18.1
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000013.jpg",
+   "ref": "第七周下跌了",
+   "on": "第七周下跌了",
+   "off": "第七周下跌了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 21.0,
+   "ms_off": 14.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000016.jpg",
+   "ref": "10年期的美债收益率跌10个BP",
+   "on": "10年期的美债收益率跌10个BP",
+   "off": "10年期的美债收益率跌10个BP",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.5,
+   "ms_off": 26.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000019.jpg",
+   "ref": "",
+   "on": "",
+   "off": "",
+   "n_on": 0,
+   "n_off": 0,
+   "ms_on": 6.0,
+   "ms_off": 6.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000022.jpg",
+   "ref": "也是一个非常大的一个单周跌幅了",
+   "on": "也是一个非常大的一个单周跌幅了",
+   "off": "也是一个非常大的一个单周跌幅了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 29.5,
+   "ms_off": 28.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000025.jpg",
+   "ref": "这个我警告了很久了",
+   "on": "这个我警告了很久了",
+   "off": "这个我警告了很久了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 18.5,
+   "ms_off": 24.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000028.jpg",
+   "ref": "没有买AI就是落后了",
+   "on": "没有买AI就是落后了",
+   "off": "没有买AI就是落后了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 22.0,
+   "ms_off": 24.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000031.jpg",
+   "ref": "那AI现在的投入",
+   "on": "那AI现在的投入",
+   "off": "那AI现在的投入",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 20.5,
+   "ms_off": 18.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000034.jpg",
+   "ref": "到底是怎么一个未来可能又会有所怀疑了",
+   "on": "到底是怎么一个未来可能又会有所怀疑了",
+   "off": "到底是怎么一个未来可能又会有所怀疑了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 36.0,
+   "ms_off": 34.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000037.jpg",
+   "ref": "还有一个非常重要的逻辑",
+   "on": "还有一个非常重要的逻辑",
+   "off": "还有一个非常重要的逻辑",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 26.5,
+   "ms_off": 25.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000040.jpg",
+   "ref": "一上市第二天就跌",
+   "on": "一上市第二天就跌",
+   "off": "一上市第二天就跌",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 18.5,
+   "ms_off": 19.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000043.jpg",
+   "ref": "很多的资金就转为债了",
+   "on": "很多的资金就转为债了",
+   "off": "很多的资金就转为债了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 23.5,
+   "ms_off": 22.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000046.jpg",
+   "ref": "就是抛开一切进攻型的",
+   "on": "就是抛开一切进攻型的",
+   "off": "就是抛开一切进攻型的",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 22.0,
+   "ms_off": 22.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000049.jpg",
+   "ref": "很多人还至今还不明白",
+   "on": "很多人还至今还不明白",
+   "off": "很多人还至今还不明白",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 21.5,
+   "ms_off": 20.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000052.jpg",
+   "ref": "必然就造成市场崩盘",
+   "on": "必然就造成市场崩盘",
+   "off": "必然就造成市场崩盘",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 22.0,
+   "ms_off": 22.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000055.jpg",
+   "ref": "这个道理我跟美国的方面的同行讲了好长时",
+   "on": "这个道理我跟美国的方面的同行讲了好长时",
+   "off": "这个道理我跟美国的方面的同行讲了好长时",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 39.5,
+   "ms_off": 34.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000058.jpg",
+   "ref": "就是他以为这个市场水都是无穷的",
+   "on": "就是他以为这个市场水都是无穷的",
+   "off": "就是他以为这个市场水都是无穷的",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 35.5,
+   "ms_off": 31.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000061.jpg",
+   "ref": "1,000亿美元不是小数目",
+   "on": "1,000亿美元不是小数目",
+   "off": "1,000亿美元不是小数目",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 22.2,
+   "ms_off": 26.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000064.jpg",
+   "ref": "他们不相信",
+   "on": "他们不相信",
+   "off": "他们不相信",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 16.5,
+   "ms_off": 19.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000067.jpg",
+   "ref": "",
+   "on": "",
+   "off": "",
+   "n_on": 0,
+   "n_off": 0,
+   "ms_on": 8.0,
+   "ms_off": 6.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000070.jpg",
+   "ref": "当然他们崩盘又不是崩的自己的钱",
+   "on": "当然他们崩盘又不是崩的自己的钱",
+   "off": "当然他们崩盘又不是崩的自己的钱",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.5,
+   "ms_off": 34.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000073.jpg",
+   "ref": "他高管早就卖了",
+   "on": "他高管早就卖了",
+   "off": "他高管早就卖了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 18.5,
+   "ms_off": 19.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000076.jpg",
+   "ref": "什么皮衣先生",
+   "on": "什么皮衣先生",
+   "off": "什么皮衣先生",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 19.5,
+   "ms_off": 22.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000079.jpg",
+   "ref": "拼命的在卖",
+   "on": "拼命的在卖",
+   "off": "拼命的在卖",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 17.5,
+   "ms_off": 18.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000082.jpg",
+   "ref": "特别是忽悠国外的投资者过来买吧",
+   "on": "特别是忽悠国外的投资者过来买吧",
+   "off": "特别是忽悠国外的投资者过来买吧",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.5,
+   "ms_off": 30.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000085.jpg",
+   "ref": "但他自己为什么卖",
+   "on": "但他自己为什么卖",
+   "off": "但他自己为什么卖",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 21.5,
+   "ms_off": 21.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000088.jpg",
+   "ref": "我们的股票是不会减持的",
+   "on": "我们的股票是不会减持的",
+   "off": "我们的股票是不会减持的",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 28.5,
+   "ms_off": 40.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000091.jpg",
+   "ref": "其实他拼命的捞钱",
+   "on": "其实他拼命的捞钱",
+   "off": "其实他拼命的捞钱",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 23.0,
+   "ms_off": 20.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000094.jpg",
+   "ref": "其实它就是跌",
+   "on": "其实它就是跌",
+   "off": "其实它就是跌",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 20.5,
+   "ms_off": 16.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000097.jpg",
+   "ref": "说谎眼皮都不眨",
+   "on": "说谎眼皮都不眨",
+   "off": "说谎眼皮都不眨",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 17.0,
+   "ms_off": 17.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000100.jpg",
+   "ref": "现在的情况是强美元",
+   "on": "现在的情况是强美元",
+   "off": "现在的情况是强美元",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 23.0,
+   "ms_off": 20.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000103.jpg",
+   "ref": "偏高的实际利率和有吸引力的信用债的收益率在抢夺资金",
+   "on": "偏高的实际利率和有吸引力的信用债的收益率在抢夺资金",
+   "off": "偏高的实际利率和有吸引力的信用债的收益率在抢夺资金",
+   "n_on": 2,
+   "n_off": 2,
+   "ms_on": 50.0,
+   "ms_off": 49.8
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000106.jpg",
+   "ref": "他钱过不去",
+   "on": "他钱过不去",
+   "off": "他钱过不去",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 17.0,
+   "ms_off": 16.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000109.jpg",
+   "ref": "国债在抢",
+   "on": "国债在抢",
+   "off": "国债在抢",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 16.5,
+   "ms_off": 15.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000112.jpg",
+   "ref": "美元在抢钱",
+   "on": "美元在抢钱",
+   "off": "美元在抢钱",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 16.0,
+   "ms_off": 16.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000115.jpg",
+   "ref": "它的这个泡沫爆破的应该是或是不可避免的",
+   "on": "它的这个泡沫爆破的应该是或是不可避免的",
+   "off": "它的这个泡沫爆破的应该是或是不可避免的",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 36.0,
+   "ms_off": 36.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000118.jpg",
+   "ref": "我这个已经警示了小半年了",
+   "on": "我这个已经警示了小半年了",
+   "off": "我这个已经警示了小半年了",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 25.5,
+   "ms_off": 24.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000121.jpg",
+   "ref": "1月14日、1月29日、3月3日、5月14日",
+   "on": "1月14日、1月29日、3月3日、5月14日",
+   "off": "1月14日、1月29日、3月3日、5月14日",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.0,
+   "ms_off": 35.6
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000124.jpg",
+   "ref": "6月16日就是太空探测技术公司的顶部",
+   "on": "6月16日就是太空探测技术公司的顶部",
+   "off": "6月16日就是太空探测技术公司的顶部",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.5,
+   "ms_off": 30.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000127.jpg",
+   "ref": "6月22日费半和日经的顶部",
+   "on": "6月22日费半和日经的顶部",
+   "off": "6月22日费半和日经的顶部",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 25.0,
+   "ms_off": 25.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000130.jpg",
+   "ref": "恒生指数的顶部是2026年的1月29日",
+   "on": "恒生指数的顶部是2026年的1月29日",
+   "off": "恒生指数的顶部是2026年的1月29日",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 33.0,
+   "ms_off": 30.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000133.jpg",
+   "ref": "恒生科技的顶部是2025年的10月2日",
+   "on": "恒生科技的顶部是2025年的10月2日",
+   "off": "恒生科技的顶部是2025年的10月2日",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 33.5,
+   "ms_off": 29.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000136.jpg",
+   "ref": "就是这么一个时间轴时间线",
+   "on": "就是这么一个时间轴时间线",
+   "off": "就是这么一个时间轴时间线",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 28.5,
+   "ms_off": 28.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000139.jpg",
+   "ref": "2026年10月6日纳指跟标普的顶部",
+   "on": "2026年10月6日纳指跟标普的顶部",
+   "off": "2026年10月6日纳指跟标普的顶部",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 30.5,
+   "ms_off": 29.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000142.jpg",
+   "ref": "2026年的10月13日就七姐妹的顶部",
+   "on": "2026年的10月13日就七姐妹的顶部",
+   "off": "2026年的10月13日就七姐妹的顶部",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 31.5,
+   "ms_off": 30.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000145.jpg",
+   "ref": "要防止美股的风险蔓延到全球",
+   "on": "要防止美股的风险蔓延到全球",
+   "off": "要防止美股的风险蔓延到全球",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 28.0,
+   "ms_off": 28.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000148.jpg",
+   "ref": "不要失掉生活的信心",
+   "on": "不要失掉生活的信心",
+   "off": "不要失掉生活的信心",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 22.0,
+   "ms_off": 21.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000151.jpg",
+   "ref": "家人、亲人、身体、生活、朋友永远比股票重要",
+   "on": "家人、亲人、身体、生活、朋友永远比股票重要",
+   "off": "家人、亲人、身体、生活、朋友永远比股票",
+   "n_on": 2,
+   "n_off": 1,
+   "ms_on": 44.0,
+   "ms_off": 36.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000154.jpg",
+   "ref": "雷霄资战略LIDAXIAOINVESTMENTSTRATEGY刘纪鹏姜强叶儒刘旭辉推荐从财富之王到零散投资大师私人人、财富管理家、投资顾问第二版",
+   "on": "拿正版书方法：点头像进主页-橱窗",
+   "off": "拿正版书方法：点头像进主页-橱窗",
+   "n_on": 1,
+   "n_off": 1,
+   "ms_on": 29.5,
+   "ms_off": 29.5
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000157.jpg",
+   "ref": "",
+   "on": "",
+   "off": "",
+   "n_on": 0,
+   "n_off": 0,
+   "ms_on": 7.5,
+   "ms_off": 5.0
+  },
+  {
+   "path": "distill/tests/data/bench/BV1x3y8zpEGD/f_000160.jpg",
+   "ref": "的判断。在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资风险。",
+   "on": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "off": "在任何情况下，本视频中的任何内容不对任何投资做出任何形式的承诺或担保。投资者应自行决策，自担投资",
+   "n_on": 2,
+   "n_off": 2,
+   "ms_on": 75.5,
+   "ms_off": 67.6
+  }
+ ]
+}

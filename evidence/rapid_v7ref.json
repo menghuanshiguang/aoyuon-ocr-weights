@@ -1,0 +1,14 @@
+{
+  "engine": "RapidOCR (PP-OCRv4, use_det=False use_cls=False use_rec=True)",
+  "split": "test",
+  "n": 8346,
+  "exact_strict": 84.71,
+  "exact_canon": 89.0,
+  "cer_strict": 0.0214,
+  "cer_canon": 0.0135,
+  "ref_chars": 92302,
+  "pred_chars": 92249,
+  "char_ratio": 0.9994,
+  "ms_p50": 63.4,
+  "ms_mean": 123.6
+}
